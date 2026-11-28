@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "timezone": "Asia/Taipei",
+  "search_cutoff": "2026-11-29T07:01:27+08:00",
+  "counts": {
+    "new": 1,
+    "updated": 1
+  },
+  "dedup": {
+    "history_paths": [
+      "daily/2026/11/2026-11-24.md",
+      "daily/2026/11/2026-11-23.md",
+      "daily/2026/11/2026-11-22.md",
+      "daily/2026/11/2026-11-21.md",
+      "daily/2026/11/2026-11-20.md",
+      "daily/2026/11/2026-11-19.md",
+      "daily/2026/11/2026-11-18.md",
+      "daily/2026/11/2026-11-17.md",
+      "daily/2026/11/2026-11-16.md",
+      "daily/2026/11/2026-11-15.md",
+      "daily/2026/11/2026-11-14.md",
+      "daily/2026/11/2026-11-13.md",
+      "daily/2026/11/2026-11-12.md",
+      "daily/2026/11/2026-11-11.md",
+      "daily/2026/11/2026-11-10.md",
+      "daily/2026/11/2026-11-25.md",
+      "daily/2026/11/2026-11-26.md",
+      "daily/2026/11/2026-11-27.md",
+      "daily/2026/11/2026-11-28.md"
+    ],
+    "count": 19,
+    "keys": [
+      "X原始URL",
+      "GitHub owner/repo",
+      "tool name"
+    ],
+    "limitation": "已讀索引可取得19篇文章；未確認30天未列入索引紀錄。"
+  },
+  "selection_note": "不湊三項。rsrc官方README可讀，但原始X網址與貼文內容關聯尚未充分核實，僅列候選，不收錄。",
+  "items": [
+    {
+      "id": "papercraft-brand-teaching",
+      "change_type": "new",
+      "title": "Papercraft：把課程流程變成立體紙藝動畫",
+      "tool_name": "Papercraft Agent Skill",
+      "category": "圖像／影片／互動教學",
+      "problem": "教學流程只有長段文字，難以展示先後順序。",
+      "summary": "作者技能提供紙藝場景的程式骨架與視覺指引，可由相容Agent建立原創互動場景或輸出影片；仍需修改及驗收。",
+      "steps": [
+        "在支援Agent Skills的程式代理環境執行 npx skills add xikhar/papercraft。",
+        "要求製作原創『課前準備→工具整理→課後清潔』三幕紙藝場景，先交靜態預覽；提供自有文字與品牌色。",
+        "核對流程與繁中字後，依README的capture.py流程輸出9:16短片；影片需Playwright／Chrome與ffmpeg，檢查手機可讀性。"
+      ],
+      "audience": "能操作程式代理的美業老師、AI講師及設計者。",
+      "example": "三張翻起的紙卡呈現課前準備流程；編者構想，未製作實測。",
+      "cost": "技能原始碼MIT；模型、圖像生成與運算費用／免費額度未確認。",
+      "limitations_privacy": "需要程式與渲染環境；MIT不包含參考遊戲角色及第三方圖片使用權。勿提交學員個資。",
+      "x_source": {
+        "author": "Shikhar",
+        "handle": "@xikhar",
+        "url": "https://x.com/xikhar/status/2124565795003105494",
+        "posted_at": "2026-11-23T02:08:52+08:00",
+        "date_basis": "X ID換算台灣時間，與文字鏡像2026-11-22 18:08 UTC吻合。",
+        "access": "原始X頁403；第三方文字鏡像可讀，不等於已看原頁或影片。",
+        "window": "延伸7天，非當日新發布"
+      },
+      "official_sources": [
+        "https://github.com/xikhar/papercraft"
+      ],
+      "github_url": "https://github.com/xikhar/papercraft",
+      "github_owner_repo": "xikhar/papercraft",
+      "ownership": "作者@xikhar貼文鏡像後續回覆直接連向同帳號儲存庫；README列安裝命令。",
+      "license": {
+        "name": "MIT",
+        "url": "https://github.com/xikhar/papercraft/blob/main/LICENSE",
+        "scope": "技能程式與文件，不外推第三方素材"
+      },
+      "verification": {
+        "status": "作者README／LICENSE已讀；X原頁403；未實測",
+        "author_demo": "只讀到文字鏡像的展示描述，未查驗影片。",
+        "official": "README確認安裝、場景及capture.py輸出方法。",
+        "inference": "美業三幕教學是編者應用設計。",
+        "hands_on_test": false
+      },
+      "collected_date": "2026-11-29",
+      "collected_at": "2026-11-29T07:01:27+08:00",
+      "tags": [
+        "圖像",
+        "影片",
+        "互動教學"
+      ]
+    },
+    {
+      "id": "opencode-rune-native-preview",
+      "change_type": "update",
+      "previous_reference": "daily/2026/11/2026-11-27.md",
+      "change_reason": "OpenCode新增原生Rune桌面預覽版；不同於前次背景影片生成。",
+      "title": "OpenCode Rune：用預覽版檢查AI改稿差異",
+      "tool_name": "OpenCode（Rune）dev桌面版",
+      "category": "Agent／程式協作／桌面工具",
+      "problem": "AI修改網站或文件後，需要集中查看檔案差異。",
+      "summary": "官方開放Rust／Rune重寫的桌面dev版本，提供分割差異檢視與終端等介面。早期預覽的速度宣稱不作本次實測結論。",
+      "steps": [
+        "從官方anomalyco/opencode-rune README選擇符合平台的dev安裝檔，使用獨立測試專案。",
+        "開啟桌面版，依文件連接本機OpenCode服務並設定所需模型；放入一份虛構課程FAQ要求改寫。",
+        "使用分割差異檢視逐項核對日期、費用與文字，只保留人工確認的修改，不直接發布。"
+      ],
+      "audience": "已有OpenCode經驗的AI講師、網站維護者及中小企業技術協作者。",
+      "example": "修改虛構課程FAQ，檢查是否誤動報名資訊；編者設計，未測。",
+      "cost": "專案MIT；模型服務費用與免費額度未確認。",
+      "limitations_privacy": "dev版可能變動；macOS／Windows會背景下載更新。先備份，雲端模型測試不用客戶或健康資料。",
+      "x_source": {
+        "author": "OpenCode",
+        "handle": "@opencode",
+        "url": "https://x.com/opencode/status/2126433856370638952",
+        "posted_at": "2026-11-28T05:51:53+08:00",
+        "date_basis": "X ID獨立換算Asia/Taipei；聚合頁Nov27未直接當台灣日期。",
+        "access": "已開啟X原頁，403；未讀原文或展示影片。",
+        "window": "近48小時"
+      },
+      "official_sources": [
+        "https://github.com/anomalyco/opencode-rune",
+        "https://github.com/anomalyco/opencode-rune/blob/dev/docs/trying-opencode-rune.md"
+      ],
+      "github_url": "https://github.com/anomalyco/opencode-rune",
+      "github_owner_repo": "anomalyco/opencode-rune",
+      "ownership": "官方@opencode分享t.co連結直接轉到此庫，已核對。",
+      "license": {
+        "name": "MIT",
+        "url": "https://github.com/anomalyco/opencode-rune/blob/dev/LICENSE",
+        "scope": "此桌面專案，不等於模型服務免費"
+      },
+      "verification": {
+        "status": "官方README、試用文件與LICENSE已讀；X原頁403；未實測",
+        "author_demo": "未核對X展示，不採速度倍數作驗證結論。",
+        "official": "官方repo確認dev版、平台下載及分割diff。",
+        "inference": "FAQ改稿驗收是編者設計。",
+        "hands_on_test": false
+      },
+      "collected_date": "2026-11-29",
+      "collected_at": "2026-11-29T07:01:27+08:00",
+      "tags": [
+        "Agent",
+        "程式協作",
+        "桌面工具"
+      ]
+    }
+  ],
+  "facebook_draft": "讓AI做教材，也讓成果有地方可以檢查\n\nAurevia AI 工具應用情報庫｜2026-11-29\n今天整理兩個方向：把教學流程變成紙藝動畫，以及查看AI修改了哪些內容。X原頁目前無法讀取，已改查作者／官方文件；兩項都尚未親自安裝實測，以下案例是應用建議。\n\n① Papercraft：讓流程「翻出來」\n美業老師可先挑一個不涉及療效的主題，例如課前準備，把它拆成「備妥教材、整理工具、確認環境」三幕。在支援技能的程式代理輸入 npx skills add xikhar/papercraft，再要求以品牌色製作原創紙藝場景，先看靜態預覽，確認後才輸出直式短片。這則分享是台灣時間11月23日，屬七天內延伸資料。\n\n驗收重點是流程是否清楚、繁中字能否在手機讀懂；別照搬作者展示的遊戲角色。這是技能與程式骨架，需要渲染環境，模型與運算費用另查。\n\n② OpenCode Rune：改完，也要看差異\n已有OpenCode經驗的人，可研究新的原生桌面dev版本。先在測試專案放一份虛構課程FAQ，請AI調整語句，再用分割差異檢視逐項核對日期、費用及報名資訊。它是預覽版，不宜把「介面變快」直接當成品質保證。\n\n今天最值得試的是第一項：只做三幕，先確認學員看得懂，再決定是否擴成整套教材。兩個專案採MIT，仍要分開確認模型費用與素材使用權；學員個資不放進測試。\n\n完整步驟、原始貼文與GitHub資源：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/11/2026-11-29.md\n原始分享：\nhttps://x.com/xikhar/status/2124565795003105494\nhttps://x.com/opencode/status/2126433856370638952\n技能資源：https://github.com/xikhar/papercraft\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具應用 #美業教學 #Papercraft #OpenCode"
+}
