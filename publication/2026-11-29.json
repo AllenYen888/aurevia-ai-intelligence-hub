@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-29",
+  "article_path": "daily/2026/11/2026-11-29.md",
+  "article_url": "https://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/11/2026-11-29.md",
+  "github_readback": true,
+  "json_readback": true,
+  "index_readback": true,
+  "counts": {
+    "new": 1,
+    "updated": 1
+  },
+  "search_cutoff": "2026-11-29T07:01:27+08:00",
+  "metricool": {
+    "brand_id": "7530741",
+    "brand_label": "演鏡哥 美業文案創客",
+    "facebook_page_id": "105618068881145",
+    "id": "445905262",
+    "uuid": "1836636965504502920",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530741&openWithPostUuid=1836636965504502920",
+    "publicationDate": {
+      "dateTime": "2026-11-29T07:04:00",
+      "timezone": "Asia/Taipei"
+    },
+    "status": "PENDING",
+    "publicUrl": null
+  },
+  "verification": "當日GitHub文章及發布紀錄原不存在；兩次Metricool當日待發布與分析均空，提交一次後回查同id/uuid為PENDING。尚無實際FB URL，不宣稱已發布。"
+}
