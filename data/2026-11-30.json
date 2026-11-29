@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "timezone": "Asia/Taipei",
+  "search_cutoff": "2026-11-30T07:07:18+08:00",
+  "counts": {
+    "new": 2,
+    "updated": 0
+  },
+  "dedup": {
+    "history_count": 20,
+    "history_paths": [
+      "daily/2026/11/2026-11-24.md",
+      "daily/2026/11/2026-11-23.md",
+      "daily/2026/11/2026-11-22.md",
+      "daily/2026/11/2026-11-21.md",
+      "daily/2026/11/2026-11-20.md",
+      "daily/2026/11/2026-11-19.md",
+      "daily/2026/11/2026-11-18.md",
+      "daily/2026/11/2026-11-17.md",
+      "daily/2026/11/2026-11-16.md",
+      "daily/2026/11/2026-11-15.md",
+      "daily/2026/11/2026-11-14.md",
+      "daily/2026/11/2026-11-13.md",
+      "daily/2026/11/2026-11-12.md",
+      "daily/2026/11/2026-11-11.md",
+      "daily/2026/11/2026-11-10.md",
+      "daily/2026/11/2026-11-25.md",
+      "daily/2026/11/2026-11-26.md",
+      "daily/2026/11/2026-11-27.md",
+      "daily/2026/11/2026-11-28.md",
+      "daily/2026/11/2026-11-29.md"
+    ],
+    "keys": [
+      "X原始URL",
+      "GitHub owner/repo",
+      "tool name"
+    ],
+    "limitation": "已讀索引可取得20篇歷史文章，未確認30天未列入索引紀錄。"
+  },
+  "selection_note": "保留2項，不湊三項。Powermove候選未取得可核對的近期完整X原始網址；RCH計畫偏工程且未確認適用場景，未收錄。",
+  "items": [
+    {
+      "id": "tripo-studio-mcp-product-prop",
+      "change_type": "new",
+      "title": "Tripo Studio MCP：用對話製作3D展示道具",
+      "tool_name": "Tripo Studio MCP",
+      "category": "圖像／3D／Agent工作流",
+      "problem": "製作教學或商品情境圖時，缺少可旋轉檢視的原創3D道具。",
+      "summary": "官方遠端MCP讓相容Agent透過Studio帳號生成與編修模型，使用既有Studio點數，不需另設API key；先讀取確認連接，再決定是否執行扣點生成。",
+      "steps": [
+        "在已安裝的相容Agent依官方指南安裝技能；Node.js需22.20+，命令為 npx skills add Tripo-Developer/Tripo-Studio-MCP --skill tripo-studio-mcp。",
+        "依所用客戶端設定OAuth連接 https://msapi.tripo3d.ai/mcp，核對帳號權限；先要求列出至多兩個資產及近期任務，空清單亦可驗證成功。",
+        "確認本次點數成本後，請Agent製作一個原創無商標瓶身道具並顯示預覽；檢查造型後下載保存，不將模型當作精確包裝尺寸或實拍證明。"
+      ],
+      "audience": "具備Agent／MCP操作能力的美業內容設計者、AI講師及3D工作者。",
+      "example": "為自有教學簡報製作一個無商標的展示瓶道具；屬編者構想，未生成測試。",
+      "cost": "使用Studio共用點數，每項任務與網頁版同成本；Free個人帳號可連接，免費試用次數與免費重試不適用MCP。具體點數／免費額度未確認。",
+      "limitations_privacy": "目前不支援Team帳號；MCP生成資產不出現在Studio網頁資產庫，下載連結會到期。參考圖送往雲端服務，僅用自有或獲授權素材；生成內容商用條件本次未確認。",
+      "x_source": {
+        "author": "Tripo",
+        "handle": "@tripoai",
+        "url": "https://x.com/tripoai/status/2126330210714862005",
+        "posted_at": "2026-11-27T23:00:02+08:00",
+        "date_basis": "X Snowflake ID換算Asia/Taipei。",
+        "access": "已實際開啟原頁，403；未讀取X原文或示範影片。",
+        "window": "延伸7天，非當日新發布"
+      },
+      "official_sources": [
+        "https://www.tripo3d.ai/blog/tripo-studio-mcp",
+        "https://studio.tripo3d.ai/mcp",
+        "https://github.com/Tripo-Developer/Tripo-Studio-MCP"
+      ],
+      "github_url": "https://github.com/Tripo-Developer/Tripo-Studio-MCP",
+      "github_owner_repo": "Tripo-Developer/Tripo-Studio-MCP",
+      "ownership": "Tripo官方部落格的安裝步驟直接指定此庫，已核對；公開技能庫不等於雲端服務完整開源。",
+      "verification": {
+        "status": "官方部落格、MCP說明及README已讀；X原頁403；未實測",
+        "author_demo": "未核對X影片；不轉述展示效果為已證實結果。",
+        "official": "已確認OAuth、個人帳號、生成編修及Studio點數規則。",
+        "inference": "無商標瓶身道具是編者建議。",
+        "hands_on_test": false
+      },
+      "collected_date": "2026-11-30",
+      "collected_at": "2026-11-30T07:07:18+08:00",
+      "tags": [
+        "圖像",
+        "3D",
+        "Agent工作流"
+      ]
+    },
+    {
+      "id": "nvidia-auto-ontology-business-definitions",
+      "change_type": "new",
+      "title": "NVIDIA Auto Ontology：讓AI先對齊營運指標定義",
+      "tool_name": "NVIDIA Auto Ontology",
+      "category": "研究／資料語意／Agent",
+      "problem": "不同系統對營收、顧客或訂單的定義不一致，Agent可能選錯資料表與計算方式。",
+      "summary": "官方專案從企業中繼資料建立與校驗語意關係，透過MCP、CLI或API供Agent使用，回答可附SQL與處理步驟。近期X分享不代表專案當日才發布；不是正確率或營收保證。",
+      "steps": [
+        "由技術人員依官方Quickstart準備Docker Compose v2、uv與NVIDIA API key；先使用獨立測試環境，clone NVIDIA/auto-ontology並複製.env.example，替換所有預設密碼。",
+        "依README載入官方Wide World Importers範例資料、啟動服務，在Settings → Semantic Compilation啟用編譯；不把範例的重建資料指令用於正式庫。",
+        "先問一題已知答案的範例銷售問題，對照SQL；再問資料中不存在的廣告支出問題，檢查是否指出缺資料。通過後才評估自家資料定義。"
+      ],
+      "audience": "有資料庫及部署人員的中小企業、AI顧問與資料工程師；不是初學者一鍵工具。",
+      "example": "美業顧問先釐清『營收』是實收、開票或扣除退款後金額，再評估Agent查詢流程；編者設計，未部署。",
+      "cost": "專案採Apache-2.0；部署、模型API費用與免費額度未確認，開源不等於零成本。",
+      "limitations_privacy": "需要部署、權限及專家校驗；模型端點、資料結構及查詢結果的處理範圍須先檢查。先用官方範例，不導入客戶或健康資料；單一簡單資料源可能直接SQL已足夠。",
+      "x_source": {
+        "author": "elvis",
+        "handle": "@omarsar0",
+        "url": "https://x.com/omarsar0/status/2126820737369649635",
+        "posted_at": "2026-11-29T07:29:12+08:00",
+        "date_basis": "X Snowflake ID換算Asia/Taipei；聚合頁Nov28未直接當台灣日期。",
+        "access": "已實際開啟原頁，403；此為創作者分享入口，非NVIDIA官方發布日期或親自實測證據。",
+        "window": "近48小時"
+      },
+      "official_sources": [
+        "https://github.com/NVIDIA/auto-ontology",
+        "https://github.com/NVIDIA/auto-ontology/blob/main/README.md"
+      ],
+      "github_url": "https://github.com/NVIDIA/auto-ontology",
+      "github_owner_repo": "NVIDIA/auto-ontology",
+      "ownership": "NVIDIA官方組織所屬專案，README及授權均列NVIDIA，已核對。",
+      "license": {
+        "name": "Apache-2.0",
+        "source": "https://github.com/NVIDIA/auto-ontology/blob/main/LICENSE",
+        "scope": "此專案；不外推模型服務或第三方依賴"
+      },
+      "verification": {
+        "status": "NVIDIA README／LICENSE已讀；X原頁403；未部署實測",
+        "author_demo": "只作近期分享入口，不聲稱已看原文或作者實測。",
+        "official": "README確認資料定義、驗證、MCP／CLI／API與範例部署。",
+        "inference": "美業實收／退款定義為編者應用建議。",
+        "hands_on_test": false
+      },
+      "collected_date": "2026-11-30",
+      "collected_at": "2026-11-30T07:07:18+08:00",
+      "tags": [
+        "研究",
+        "資料語意",
+        "Agent"
+      ]
+    }
+  ],
+  "facebook_draft": "AI做圖前先看成本，AI算數前先問定義\n\nAurevia AI 工具應用情報庫｜2026-11-30\n今天保留兩項：Tripo Studio MCP的3D工作流，以及NVIDIA Auto Ontology的資料定義方法。X原頁目前無法讀取，以下以官方文件查核；兩項都未親自安裝實測，案例是應用建議。\n\n① 做展示道具：Tripo Studio MCP\n需要原創3D瓶身或教學道具的人，可研究用相容Agent連接Tripo Studio。先依官方指南安裝技能、完成OAuth，再用「列出兩個資產與近期任務」確認連接。接著先查扣點，才請Agent生成一個無商標道具、顯示預覽。\n\n11月27日分享，屬七天延伸。Free個人帳號能連接，不代表每次生成免費；MCP也不適用網頁版的免費試用與免費重試。模型要及時下載，參考圖只用自有或獲授權素材，生成物不能冒充實拍商品。\n\n② 做營運分析：NVIDIA Auto Ontology\n「本月營收」到底是開票、實收，還是扣掉退款？定義沒對齊，AI查得到數字也可能回答錯。這個專案協助建立資料語意，讓Agent查詢時帶回SQL與處理步驟。\n\n它適合有技術人員的團隊：先照官方文件部署範例庫，測一題已知答案，再問一題缺乏資料的問題，檢查是否坦白說明無法回答。先用範例驗收，再評估正式資料；開源也仍有模型及部署成本。\n\n先試一個Tripo道具，逐項驗收造型、用途與扣點；素材權利與最後判斷仍由人負責。\n\n完整步驟及GitHub入口：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/11/2026-11-30.md\n原始分享：\nhttps://x.com/tripoai/status/2126330210714862005\nhttps://x.com/omarsar0/status/2126820737369649635\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具應用 #美業AI #Tripo #資料治理"
+}
