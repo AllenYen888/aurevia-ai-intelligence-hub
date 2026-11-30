@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Taipei",
+  "article_path": "daily/2026/12/2026-12-01.md",
+  "article_url": "https://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-01.md",
+  "github_readback_verified": true,
+  "metricool": {
+    "brand_id": 7530741,
+    "brand_name": "演鏡哥 美業文案創客",
+    "facebook_page_id": "105618068881145",
+    "id": 448585366,
+    "uuid": "7019336176824307034",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530741&openWithPostUuid=7019336176824307034",
+    "scheduled_at": "2026-12-01T07:09:49+08:00",
+    "status": "PENDING",
+    "publicUrl": null
+  },
+  "notes": "已提交單一facebook貼文，回查PENDING僅表示已排程。未確認PUBLISHED及實際FB URL，不重複建立。查核X原頁403，作者／官方來源已讀，未實測。",
+  "counts": {
+    "new": 3,
+    "updated": 0
+  }
+}
