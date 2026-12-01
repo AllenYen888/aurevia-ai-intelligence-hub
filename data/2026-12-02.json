@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-02",
+  "timezone": "Asia/Taipei",
+  "search_cutoff": "2026-12-02T07:03:38+08:00",
+  "search_window": "優先近48小時；亦檢查7天延伸候選Krea Motion但不足以核實具體功能，未收錄。",
+  "history": {
+    "articles_read": 22,
+    "window_days": 30,
+    "scope": "索引可取得22篇文章；未確認未列入索引的其他紀錄",
+    "dedup_keys": [
+      "x_source.url",
+      "github owner/repo",
+      "tool_name"
+    ],
+    "new_count": 2,
+    "update_count": 0
+  },
+  "items": [
+    {
+      "id": "mistral-multimodal-embed-1b",
+      "title": "用一句話搜尋品牌照片與影片",
+      "tool_name": "Mistral Multimodal Embed（Clipstral）",
+      "category": "研究／素材檢索／多模態AI",
+      "problem": "素材檔名不清楚，難以找回需要的畫面。",
+      "summary": "官方模型卡確認可將文字、圖像與影片編成可比較的向量，用於素材檢索與去重；不是圖片生成工具。",
+      "steps": [
+        "由官方模型卡連結進入GitHub專案，在隔離Python環境依README執行 uv sync。",
+        "先用 uv run python app.py 開啟官方示範，使用公開範例驗證環境；再以自有少量素材測試。",
+        "準備10張已知答案的照片，以繁中描述查詢並人工記錄前五名是否命中；通過後再擴充資料量。"
+      ],
+      "audience": "有技術協作者的品牌團隊、AI講師與素材管理人員。",
+      "example": "用「白色桌面上的精華液瓶」搜尋自有產品照片；此為編輯建議，繁中命中率未實測。",
+      "cost": "模型與推論程式Apache-2.0；自備運算與儲存。商用託管服務費用／免費額度未確認。",
+      "limitations_privacy": "需部署與建索引；語意相似不等於內容正確。官方程式使用trust_remote_code，執行前審閱來源並固定版本；測試先用可公開素材，顧客影像與向量索引均控管權限。",
+      "x_source": {
+        "author": "Mistral AI",
+        "handle": "@MistralAI",
+        "url": "https://x.com/MistralAI/status/2127405079850271079",
+        "published_at": "2026-11-30T22:11:10.968+08:00",
+        "date_basis": "依X貼文ID時間戳換算Asia/Taipei，原頁403，並非從原頁讀得日期"
+      },
+      "official_sources": [
+        "https://mistral.ai/news/mistral-multimodal-embed/",
+        "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+      ],
+      "github_url": "https://github.com/mistral/mistral-multimodal-embed",
+      "github_owner_verified": "官方Hugging Face模型卡GitHub連結由mistralai舊路徑導向mistral/mistral-multimodal-embed；README回連官方公告與模型卡。",
+      "license": "Apache-2.0（官方模型卡及公告明列）",
+      "verification": "X原頁已開啟但403，未讀原文或觀看展示；官方公告、模型卡及README已讀；未親自部署測試。官方2026-11-30公告，非今日新發布。",
+      "tags": [
+        "search",
+        "multimodal",
+        "media-library"
+      ],
+      "change_type": "new",
+      "collected_at": "2026-12-02T07:03:38+08:00"
+    },
+    {
+      "id": "spellcast3d",
+      "title": "按工序批次製作3D道具",
+      "tool_name": "Spellcast3D",
+      "category": "圖像／3D／開源工具",
+      "problem": "製作多件道具時，反覆切換模型與工序。",
+      "summary": "作者README確認採圖片、3D、重拓樸與貼圖烘焙的分階段批次流程，輸出GLB、FBX或OBJ；適合具硬體條件者評估。",
+      "steps": [
+        "核對Windows或Linux、NVIDIA至少8GB顯示記憶體、16GB RAM與約92GB磁碟空間，再由作者Releases下載。",
+        "依README解壓並啟動，先用無商標、自有圖片建立兩個簡單道具，等待必要模型下載。",
+        "依序檢查圖片、網格、拓樸及烘焙結果，選擇符合用途授權的組件後匯出，另行驗收形狀與貼圖。"
+      ],
+      "audience": "有NVIDIA工作站的3D設計師、教學動畫製作者。",
+      "example": "為虛構美容教室製作托盤與收納盒道具；不把生成模型當成真實產品尺寸或效果證據。",
+      "cost": "作者列為免費本機應用；自備硬體、電力與儲存。選用模型或服務可能另有條件，未確認一律免費商用。",
+      "limitations_privacy": "非一般手機工具；初次需大量下載。作者授權表含限制性組件，不能以主程式開源推定全部輸出可販售；商用前逐項核對。圖片僅使用已授權素材。",
+      "x_source": {
+        "author": "帳號顯示名稱未確認（分享者，非工具作者）",
+        "handle": "@aiaicreate",
+        "url": "https://x.com/aiaicreate/status/2127406596062101852",
+        "published_at": "2026-11-30T22:17:12.461+08:00",
+        "date_basis": "依X貼文ID時間戳換算Asia/Taipei；原頁403，分享內容及展示未獨立核實；功能僅依作者README"
+      },
+      "official_sources": [
+        "https://github.com/IgorAherne/spellcast3d",
+        "https://github.com/IgorAherne/spellcast3d/blob/main/README.md"
+      ],
+      "github_url": "https://github.com/IgorAherne/spellcast3d",
+      "github_owner_verified": "作者Igor Aherne的儲存庫README列明Spellcast3D，並連結官方spellcast3d.com。不是X分享者的專案。",
+      "license": "主程式AGPL-3.0；README明列各模型／第三方組件各自授權，不能一概視為相同授權。",
+      "verification": "X原頁已開啟但403，未讀分享原文或觀看示範；作者README與授權表已讀，未親自安裝測試。",
+      "tags": [
+        "3d",
+        "batch-workflow",
+        "local-ai"
+      ],
+      "change_type": "new",
+      "collected_at": "2026-12-02T07:03:38+08:00"
+    }
+  ],
+  "best_pick": {
+    "id": "mistral-multimodal-embed-1b",
+    "reason": "先做10張已知答案素材的搜尋驗收，與品牌既有資產直接相關；仍需技術協助。"
+  },
+  "excluded": [
+    {
+      "tool": "Krea Motion",
+      "reason": "X原頁403，Motion頁無可讀操作說明；官網僅確認入口，未據第三方整理杜撰具體功能／額度。",
+      "x_url": "https://x.com/krea_ai/status/2125990539933978753",
+      "published_at": "2026-11-27T00:30:18.371+08:00"
+    }
+  ],
+  "facebook_draft": "照片拍了一堆，要用時卻找不到？先讓AI幫你找素材\n\nAurevia AI 工具應用情報庫｜2026-12-02\n\n今天保留兩項有官方文件可核對的工具，先解決素材搜尋與製作流程，不為湊數塞入未確認資訊。\n\n① Clipstral：Mistral公開的多模態嵌入模型，把文字、照片與影片轉成可比較的向量。可以用一句描述找畫面，也能協助找近似素材。它不生成圖片，適合累積許多產品照、課程照片的團隊，請技術夥伴協助部署。\n\n小測試這樣做：先挑10張自有照片，寫下每張的正確內容；再用「白色桌面上的精華液瓶」等描述搜尋，人工檢查前五名。繁中描述能否準確找到你的產品，要用自己的資料驗收，不能直接套用官方分數。\n\n② Spellcast3D：把多件道具按工序批次處理，從圖片、3D網格到拓樸與貼圖。可評估用於虛構美容教室的托盤、收納盒；需要NVIDIA顯示卡及足夠記憶體、磁碟空間，較適合設計工作站。\n\n今天最值得試的是Clipstral的小型素材搜尋測試。先證明能找回需要的畫面，再談擴充整個品牌素材庫。\n\n查核提醒：兩則X原頁均403，未讀原文或觀看展示；已核對官方模型卡或作者README，未親自實測。上述美業案例為應用建議。開源不代表所有模型、素材與運算免費，Spellcast3D各組件的商用條件須分別核對。\n\n完整步驟與GitHub入口：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-02.md\n原始X入口：\nhttps://x.com/MistralAI/status/2127405079850271079\nhttps://x.com/aiaicreate/status/2127406596062101852\n資源索引：https://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/INDEX.md\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具 #素材管理 #美業AI #開源資源",
+  "article_url": "https://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-02.md"
+}
