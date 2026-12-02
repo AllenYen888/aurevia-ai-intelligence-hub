@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-03",
+  "timezone": "Asia/Taipei",
+  "search_cutoff": "2026-12-03T07:04:19+08:00",
+  "search_window": "近48小時X分享入口；工具發布日與分享日分開，不強湊3項",
+  "history": {
+    "articles_read": 23,
+    "window_days": 30,
+    "scope": "索引可取得23篇文章；未確認未列入索引的其他紀錄",
+    "dedup_keys": [
+      "x_source.url",
+      "github owner/repo",
+      "tool_name"
+    ],
+    "new_count": 2,
+    "update_count": 0
+  },
+  "items": [
+    {
+      "id": "baidu-unlimited-svg",
+      "title": "將自有點陣圖轉為可編輯SVG",
+      "tool_name": "ERNIE Unlimited SVG",
+      "category": "圖像／向量設計／開源模型",
+      "problem": "只有PNG的簡單圖示或流程圖，改色與放大不方便。",
+      "summary": "官方README與模型卡確認提供圖片轉結構化SVG的模型與推論範例；輸出仍須人工比對，不能當成精準還原保證。",
+      "steps": [
+        "準備一張無個資、已授權的簡單圖示；技術人員核對x86-64 Linux與BF16相容NVIDIA GPU。",
+        "由 baidu/Unlimited-SVG 依README建立Python環境，安裝指定依賴，執行 infer_hf.py 處理該圖片；也可先查看README所連社群示範入口。",
+        "以向量編輯器開啟output.svg，核對輪廓、中文字與位置，試改單一配色後再匯出。"
+      ],
+      "audience": "有設計與技術協作者的小企業、AI教學講師。",
+      "example": "將自繪的「清潔、取量、收納」圖示轉為SVG，調整品牌色後放入教材；這是應用建議，未實測。",
+      "cost": "程式與模型卡標示MIT；本機運算自付。社群示範的可用性及免費額度未確認。",
+      "limitations_privacy": "不是精準CAD重建或文字正確性保證；細字、幾何與圖層需驗收。公開示範不放顧客照片或未公開產品圖。本機範例會下載模型並執行自訂模型程式，應先審閱來源。",
+      "x_source": {
+        "author": "Baidu",
+        "handle": "@Baidu_Inc",
+        "url": "https://x.com/Baidu_Inc/status/2127594465800204412",
+        "published_at": "2026-12-01T10:43:44.097+08:00",
+        "date_basis": "依貼文ID時間戳換算Asia/Taipei，非從X原頁讀得日期"
+      },
+      "official_sources": [
+        "https://github.com/baidu/Unlimited-SVG",
+        "https://huggingface.co/baidu/Unlimited-SVG"
+      ],
+      "github_url": "https://github.com/baidu/Unlimited-SVG",
+      "github_owner_verified": "Baidu組織儲存庫與baidu官方模型卡同名對應；README署名Baidu ERNIE Multimodal Team。",
+      "license": "MIT（GitHub授權標示及官方模型卡確認）",
+      "verification": "已嘗試開啟X原頁但工具無法取得，未讀原文或觀看展示；官方README、推論程式與模型卡已讀，未親自執行。官方12月1日發布，非今日新發布。",
+      "tags": [
+        "svg",
+        "design",
+        "open-model"
+      ],
+      "change_type": "new",
+      "collected_at": "2026-12-03T07:04:19+08:00"
+    },
+    {
+      "id": "image-cockpit-codex-workflows",
+      "title": "把像素圖改稿與動畫輸出放進同一工作台",
+      "tool_name": "Image Cockpit for Codex Workflows",
+      "category": "Agent／圖像編修／像素動畫",
+      "problem": "像素圖生成、局部改稿與動畫輸出分散，難追蹤交接結果。",
+      "summary": "作者README確認以本機檔案inbox/outbox交接Codex工作，提供圖像與動畫操作介面；本身不直接呼叫OpenAI API，亦非OpenAI官方專案。",
+      "steps": [
+        "clone作者儲存庫，在已安裝相容Codex的電腦執行 npm install、npm run dev:all，並以 npm run doctor 檢查環境。",
+        "先用自有圖建立手動交接工作，核對inbox與outbox；確認Codex環境有圖像生成能力，不把程序備援圖當模型成果。",
+        "選圖後以編號矩形加改稿說明，匯入實際回傳結果，再依支援格式輸出PNG、GIF或sprite sheet並人工檢查。"
+      ],
+      "audience": "已使用Codex的進階AI講師、互動教材與像素動畫製作者。",
+      "example": "製作原創「洗手提醒」小角色的簡單待機動畫，先確認每格動作與配色一致。",
+      "cost": "程式MIT；Codex帳號、圖像能力與用量限制另計，免費額度未確認。",
+      "limitations_privacy": "有本機GUI不代表生成離線；內容可能交給Codex服務。安裝Codex不等於一定可用imagegen；內建程序PNG與mock驗收不能證明真實生成。僅提供授權素材。",
+      "x_source": {
+        "author": "DEXTUNE（分享者）",
+        "handle": "@dextune",
+        "url": "https://x.com/dextune/status/2127681607297622060",
+        "published_at": "2026-12-01T16:30:00.249+08:00",
+        "date_basis": "依貼文ID時間戳換算Asia/Taipei；分享者與專案維護者分別列示"
+      },
+      "official_sources": [
+        "https://github.com/dreiachse-cyber/image-cockpit-for-codex-workflows"
+      ],
+      "github_url": "https://github.com/dreiachse-cyber/image-cockpit-for-codex-workflows",
+      "github_owner_verified": "作者專案README明列工具名稱、Codex交接方式及非官方聲明；owner為dreiachse-cyber，並非分享者dextune。",
+      "license": "程式MIT；README明示不替使用者生成圖像或遊戲美術清除權利。",
+      "verification": "X原頁已嘗試開啟但無法取得，未讀分享原文或觀看展示；作者README已讀，未安裝實測。近期分享既有工具，不宣稱今日發布。",
+      "tags": [
+        "agents",
+        "pixel-art",
+        "animation"
+      ],
+      "change_type": "new",
+      "collected_at": "2026-12-03T07:04:19+08:00"
+    }
+  ],
+  "best_pick": {
+    "id": "baidu-unlimited-svg",
+    "reason": "先用自有簡單圖示驗證可編輯性與清晰度，驗收明確；本機仍需相容GPU與技術協助。"
+  },
+  "excluded": [
+    {
+      "tool": "Seed TTS 3.0",
+      "x_url": "https://x.com/BytePlusGlobal/status/2127736393896227082",
+      "reason": "X不可讀，官方文件開啟僅有JavaScript頁面框架；搜尋索引雖有摘要，但不冒充已讀完整文件，不收錄為合格條目。"
+    }
+  ],
+  "facebook_draft": "PNG圖示想改品牌色？今天先試一張，不急著重做整套教材\n\nAurevia AI 工具應用情報庫｜2026-12-03\n\n今天整理兩項近期X分享入口，再用作者文件查核，重點放在教材素材的修改與重複使用。\n\n① ERNIE Unlimited SVG：把圖片轉成可編輯SVG。若你只有自繪圖示的PNG，想放大或調整品牌色，可以請技術夥伴協助做一張測試。官方提供本機推論範例，也連結社群示範；中文字、線條與位置仍要人工核對，不能當成一鍵精準還原。\n\n最實際的起步，是拿自己畫的「清潔、取量、收納」其中一張圖示，轉出SVG後，只修改一個顏色，再放大看輪廓與文字有沒有跑掉。先證明能編輯、能看清楚，再決定是否處理整套教材。\n\n② Image Cockpit：讓像素圖生成、局部改稿與動畫輸出在同一介面進行。它把工作寫入本機inbox，交給Codex處理，再從outbox匯回；適合已有Codex經驗的人做原創教學小角色。\n\n要留意：這是非官方工具。沒有直接呼叫API，不代表生成完全離線或免費；環境須具備圖像生成能力。內建程序備援圖，也不能當成AI模型真的完成了工作。\n\n今日首選是Unlimited SVG的小圖示測試，驗收標準很清楚：能改色、放大後可讀、與原圖一致。兩則X原頁皆無法取得，未讀原文或觀看展示；已核對官方或作者文件，尚未親自實測。以上案例都是應用建議。\n\n完整步驟、限制與GitHub資源：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-03.md\n原始X入口：\nhttps://x.com/Baidu_Inc/status/2127594465800204412\nhttps://x.com/dextune/status/2127681607297622060\n資源索引：https://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/INDEX.md\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具 #美業教材 #向量設計 #AI工作流",
+  "article_url": "https://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-03.md"
+}
