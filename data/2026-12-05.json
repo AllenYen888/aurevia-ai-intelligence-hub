@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-05",
+  "timezone": "Asia/Taipei",
+  "search_cutoff": "2026-12-05 06:59:57 Asia/Taipei",
+  "search_window": "近48小時優先，另搜尋7天候選但未收錄",
+  "history": {
+    "available_articles": 25,
+    "scope": "索引可取得2026-11-10至2026-12-04的25篇日誌皆已讀；未確認未列索引的其他30天紀錄",
+    "dedup_keys": [
+      "x_source.url",
+      "github owner/repo",
+      "tool"
+    ],
+    "matched_existing": false
+  },
+  "items": [
+    {
+      "id": "bfl-flux31-mask-edit-20261205",
+      "date": "2026-12-05",
+      "tags": [
+        "圖像",
+        "遮罩編修",
+        "美業",
+        "商品行銷"
+      ],
+      "title": "商品情境圖只改背景：FLUX 3.1 遮罩編修",
+      "tool": "FLUX 3.1 Image",
+      "category": "圖像／商品素材",
+      "problem": "更換情境背景時，避免瓶身與標籤被連帶修改。",
+      "summary": "官方文件提供遮罩控制：黑色保留第一張圖原像素、白色可修改、灰色混合。這是文件確認的功能，並非本次生成實測。",
+      "steps": [
+        "準備有權使用的商品照，將它設為第一張參考圖。",
+        "建立與原圖同長寬比的遮罩：商品與標籤黑色、背景白色；API使用mask，resolution與aspect_ratio設match_first_image。",
+        "描述新背景與光線，生成後逐一核對標籤、容量、輪廓及遮罩邊緣；合格才批次製作。"
+      ],
+      "audience": "美業品牌、保健商品電商、AI教學者",
+      "example": "同一瓶保養品製作米白工作室與節慶背景兩張情境圖；屬本次應用推論，未實測。",
+      "cost": "官方定價頁查得1K約1MP：fast現價US$0.0075／張（原US$0.015）；quality現價US$0.015（原US$0.03），頁面標示五折至12月17日。輸入參考圖包含在價格內；免費額度未確認。以實際結帳為準。",
+      "limitations_privacy": "灰色大面積過渡可能重影；替換物件或陰影超出白色範圍時應調整遮罩。只上傳有權使用的素材與經同意的人像；合成情境不可當作療效或使用前後效果證據。",
+      "x_source": {
+        "author": "Black Forest Labs",
+        "handle": "@bfl_ai",
+        "url": "https://x.com/bfl_ai/status/2128552176729694556",
+        "post_date": "2026-12-04T02:09:20+08:00",
+        "date_basis": "依X Snowflake ID獨立換算；原頁不可讀，非從原文核實時間",
+        "access": "已嘗試開啟，工具回報不可存取；未讀原文、未觀看展示"
+      },
+      "official_sources": [
+        "https://bfl.ai/blog/flux-3-1",
+        "https://docs.bfl.ai/flux_3_1/flux31_image_overview",
+        "https://docs.bfl.ai/flux_3_1/flux31_image_edit",
+        "https://bfl.ai/pricing"
+      ],
+      "github_project_url": null,
+      "github_note": "無：未確認此3.1模型的官方公開專案儲存庫。其他FLUX版本不替代本項。",
+      "verification": {
+        "official": "公告、操作文件、定價頁已讀",
+        "author_demo": "未核實X展示",
+        "inference": "美業／保健商品情境圖流程由本次推論",
+        "tested": false
+      },
+      "published_date": "官方公告2026-12-03；X時間依ID為台灣2026-12-04",
+      "collected_date": "2026-12-05",
+      "change_type": "new"
+    }
+  ],
+  "counts": {
+    "new": 1,
+    "updated": 0
+  },
+  "excluded": [
+    {
+      "tool": "Krea Bots",
+      "reason": "官方功能已查核，但未核實近期X完整原始貼文URL，暫不收錄"
+    },
+    {
+      "tool": "Code as Pixels",
+      "reason": "未核實完整X原始貼文URL與可讀作者README，暫不收錄"
+    }
+  ],
+  "facebook_draft": "商品照只想換背景，瓶身標籤卻跟著變？先把「不能改的地方」說清楚。\n\n【Aurevia AI 工具應用情報庫｜2026-12-05】\n今天精選 FLUX 3.1 Image 的遮罩編修，適合美業與保健品牌製作商品情境圖。本次只收錄一項：其他候選的近期 X 原始網址尚未核實，不為了湊數降低標準。\n\n可以從一張自己有權使用的商品照開始：\n① 把原圖放在第一張參考圖。\n② 遮罩用黑色保留瓶身與標籤、白色標出可換的背景。\n③ 指定背景與光線，生成後放大核對品牌字樣、容量與輪廓，再決定是否採用。\n\n官方文件說明黑色區域會合成保留原圖像素；灰色是混合過渡，塗得太寬可能出現重影。因此，應先用一張圖驗收，再考慮批次製作。不要上傳未獲同意的顧客照片，也別把合成圖當成保養效果證據。以上是文件查核與應用建議，尚未親自實測；X 原頁無法讀取。\n\n原始來源：\nhttps://x.com/bfl_ai/status/2128552176729694556\n官方操作：\nhttps://docs.bfl.ai/flux_3_1/flux31_image_edit\n完整步驟、費用及驗證紀錄：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-05.md\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具應用 #美業行銷 #商品攝影"
+}
