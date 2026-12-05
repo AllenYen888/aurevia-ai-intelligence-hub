@@ -11,6 +11,7 @@
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530741&openWithPostUuid=7046461191919387433",
   "publicUrl": null,
   "notes": "當日文章與JSON已回讀，索引已核對；發布前當日Metricool待發及FB分析均無列。",
-  "scheduled_at": "2026-12-06T07:04:52+08:00",
-  "status_note": "提交回傳PENDING；已回查待發清單。尚未取得PUBLISHED及實際FB URL，不宣稱已發布。"
+  "scheduled_at": "2026-12-06T07:04:00+08:00",
+  "status_note": "提交回傳PENDING；已回查待發清單。尚未取得PUBLISHED及實際FB URL，不宣稱已發布。",
+  "requested_at": "2026-12-06T07:04:52+08:00"
 }
