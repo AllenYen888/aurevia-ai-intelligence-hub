@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-06",
+  "timezone": "Asia/Taipei",
+  "search_cutoff": "2026-12-06T07:01:45+08:00",
+  "search_window": "三項皆近48小時X入口，日期依ID換算",
+  "history": {
+    "articles_read": 26,
+    "scope": "索引可取得2026-11-10至2026-12-05的26篇；未確認未列索引的其他30天紀錄",
+    "dedup_keys": [
+      "X URL",
+      "GitHub owner/repo",
+      "工具名稱"
+    ]
+  },
+  "items": [
+    {
+      "collected_date": "2026-12-06",
+      "change_type": "new",
+      "verification": "已嘗試開啟X原頁但不可讀；官方／作者文件已讀；未親自實測，未觀看原帖示範。應用例為本次推論。",
+      "id": "ideogram-illustrator-vectorizer",
+      "tags": [
+        "設計",
+        "向量",
+        "美業",
+        "品牌資產"
+      ],
+      "title": "在Illustrator把圖案轉成可編輯SVG",
+      "tool": "Ideogram for Adobe Illustrator",
+      "category": "圖像／品牌向量素材",
+      "problem": "AI圖案只能放大點陣圖，改色與印刷交接不方便。",
+      "summary": "Ideogram製作的外掛能在Illustrator內生成或轉換SVG，結果為可選取的路徑。這是近期外掛分享，不是向量模型今天才發布。",
+      "steps": [
+        "在Adobe Exchange安裝外掛；需Illustrator 2022／26.0以上與Creative Cloud桌面程式。",
+        "重開Illustrator，選Window > Extensions > Ideogram，瀏覽器登入並選擇扣點工作區。",
+        "選取自有圖案，執行Vectorizer的Simple／Detailed／Auto；轉換後改填色並檢查小字與細線。"
+      ],
+      "audience": "已有Illustrator的美業設計師、中小企業品牌人員",
+      "example": "把自有七感芳香葉片圖示轉向量，再手動套用七種品牌色；商品標籤文字另外保留可編輯文字圖層。",
+      "cost": "外掛免費安裝；生成、編修、向量化消耗Ideogram工作區點數。每次用量未確認；Illustrator費用另計。官方目前說新無創作者徽章帳號沒有免費點數，不能保證免費生成。",
+      "limitations_privacy": "雲端帳號處理，僅上傳有權使用的素材；SVG中的字形路徑不等於可重新打字的文字，細線與輪廓仍須人工核對。",
+      "x_source": {
+        "author": "Ideogram",
+        "handle": "@ideogram_ai",
+        "url": "https://x.com/ideogram_ai/status/2128912809471648023",
+        "date": "2026-12-05T02:02:21+08:00",
+        "date_basis": "依X貼文ID換算，非原頁時間核實"
+      },
+      "official_sources": [
+        "https://ideogram.ai/features/adobe-illustrator/",
+        "https://ideogram.ai/blog/image-to-editable-svg/",
+        "https://docs.ideogram.ai/quick-start-guide"
+      ],
+      "github_project_url": null,
+      "github_note": "無：未確認此外掛的官方公開儲存庫。",
+      "publication_date": "X時間依ID換算台灣2026-12-05"
+    },
+    {
+      "collected_date": "2026-12-06",
+      "change_type": "new",
+      "verification": "已嘗試開啟X原頁但不可讀；官方／作者文件已讀；未親自實測，未觀看原帖示範。應用例為本次推論。",
+      "id": "yzrkbys-burn-inspector",
+      "tags": [
+        "影片",
+        "本機",
+        "開源",
+        "素材品管"
+      ],
+      "title": "動畫參考圖與影片先檢查細微色帶",
+      "tool": "Burn Inspector",
+      "category": "AI素材後製／本機品管；基本去條紋為演算法，AI局部處理可選",
+      "problem": "AI動漫素材的細微橫紋可能在後續生成中被放大。",
+      "summary": "作者README提供色帶檢視、前後比較及圖片／影片批次清理；不是新的圖像生成模型。",
+      "steps": [
+        "取得作者儲存庫，在有Node.js的電腦進入專案執行npm start，開啟http://127.0.0.1:4187。",
+        "載入PNG或一段短動畫，先用檢視與比較功能定位橫紋，再從一次處理開始。",
+        "匯出後檢查文字與細線是否保留；影片若要保留音訊需依README準備ffmpeg。"
+      ],
+      "audience": "AI動漫短片創作者、教學素材製作者與技術協作者",
+      "example": "先清理品牌虛擬老師的動漫角色參考圖，再把合格圖送入後續影片流程；未測試成效。",
+      "cost": "MIT程式免費取得，自備電腦；選用本機模型需另備資源。",
+      "limitations_privacy": "README稱素材在本機處理；不據此聲稱已做安全稽核。先保留原檔，確認清理未磨掉細節，不套用真人保養前後證據圖。",
+      "x_source": {
+        "author": "こば（Koba）",
+        "handle": "@yzr_koba",
+        "url": "https://x.com/yzr_koba/status/2128838118531031394",
+        "date": "2026-12-04T21:05:34+08:00",
+        "date_basis": "依X貼文ID換算，原頁不可讀"
+      },
+      "official_sources": [
+        "https://github.com/yzrkbys/burn-inspector",
+        "https://github.com/yzrkbys/burn-inspector/blob/main/LICENSE"
+      ],
+      "github_project_url": "https://github.com/yzrkbys/burn-inspector",
+      "github_owner_repo": "yzrkbys/burn-inspector",
+      "repository_provenance": "原分享入口的工具名稱與作者名對應儲存庫README，作者頁顯示yuzuru kobayashi；非依同名搜尋直接認定。",
+      "license": "MIT；再散布程式需保留版權與許可聲明。",
+      "publication_date": "X時間依ID換算台灣2026-12-04"
+    },
+    {
+      "collected_date": "2026-12-06",
+      "change_type": "new",
+      "verification": "已嘗試開啟X原頁但不可讀；官方／作者文件已讀；未親自實測，未觀看原帖示範。應用例為本次推論。",
+      "id": "phai-lab-viewnext",
+      "tags": [
+        "影片",
+        "鏡頭控制",
+        "研究",
+        "開源"
+      ],
+      "title": "從照片規劃可控鏡頭：ViewNeXt研究工具",
+      "tool": "ViewNeXt",
+      "category": "影片／新視角合成／研究",
+      "problem": "需要依指定相機路徑探索同一場景的不同角度。",
+      "summary": "研究團隊提供從帶相機姿態照片生成新視角或鏡頭路徑影片的程式與adapter。生成未拍角度是合成推測，不是真實空間紀錄。",
+      "steps": [
+        "技術端依README以Linux、Python 3.10以上建立環境並安裝依賴，先確認GPU與磁碟資源。",
+        "按文件下載MiniMax-H3與ViewNeXt adapter，先跑提供的bicycle資料例，而非直接接商業素材。",
+        "沿用範例scene.json與caption，分別跑image與video模式；成功後再準備自有照片與相機姿態。"
+      ],
+      "audience": "有GPU資源的影片研發、AI教學與技術團隊",
+      "example": "研究芳香體驗場景的鏡頭分鏡，產出須標示AI概念預覽，不能宣稱為門市實景導覽。",
+      "cost": "程式及adapter可下載；GPU／儲存與雲端費用自理，線上Demo額度未確認。",
+      "limitations_privacy": "README示例768px峰值GPU記憶體約74GiB，六步adapter約76GiB，底模磁碟約150GB，不適合一般手機直接部署。涉及顧客與店內隱私的照片不放公開Demo。",
+      "x_source": {
+        "author": "Zhiwen（Aaron）Fan",
+        "handle": "@zhiwen_fan_",
+        "url": "https://x.com/zhiwen_fan_/status/2128941467645460618",
+        "date": "2026-12-05T03:56:14+08:00",
+        "date_basis": "依X貼文ID換算，原頁不可讀"
+      },
+      "official_sources": [
+        "https://github.com/phai-lab/ViewNext",
+        "https://phai-lab.github.io/ViewNext/"
+      ],
+      "github_project_url": "https://github.com/phai-lab/ViewNext",
+      "github_owner_repo": "phai-lab/ViewNext",
+      "repository_provenance": "PHAI Lab儲存庫README列出作者Zhiwen Fan及互連的官方專案頁。",
+      "license": "程式與adapter為Apache-2.0；底模MiniMax-H3另受Community License規範，不能把整套視為僅Apache-2.0。",
+      "publication_date": "README發布紀錄2026-12-04；X依ID換算台灣2026-12-05"
+    }
+  ],
+  "counts": {
+    "new": 3,
+    "updated": 0
+  },
+  "facebook_draft": "AI圖做好了，卻不能改色或交給設計師？先檢查格式。\n\n【Aurevia AI 工具應用情報庫｜2026-12-06】\n今天三種工作流：Ideogram的Illustrator外掛處理向量交接；Burn Inspector檢查AI動漫素材色帶；ViewNeXt研究指定鏡頭路徑。文件已查核；X原頁不可讀，未實測。\n\n已有Illustrator的美業品牌，建議先試第一項：\n① 從Adobe Exchange安裝外掛，重開Illustrator。\n② 在Extensions開啟Ideogram，登入並選擇扣點工作區。\n③ 選自有圖案交給Vectorizer，轉成SVG後手動改色、核對細線。\n\n例如把葉片圖示改成七種品牌色。注意：外掛免費，轉換仍耗點數；字形變成路徑，也不代表能重新打字。常改的日期、價格與商品文字，請另外保留文字圖層。\n\n本機清理先留原檔；鏡頭研究需高階GPU，合成畫面不能當實景證據。\n\n原始分享：\nhttps://x.com/ideogram_ai/status/2128912809471648023\nhttps://x.com/yzr_koba/status/2128838118531031394\nhttps://x.com/zhiwen_fan_/status/2128941467645460618\n完整操作、官方文件及GitHub專案：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-06.md\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具應用 #美業品牌 #素材工作流"
+}
