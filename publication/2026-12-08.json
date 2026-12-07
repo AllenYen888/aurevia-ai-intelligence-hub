@@ -5,10 +5,13 @@
   "github_readback": true,
   "brand_id": "7530741",
   "facebook_page_id": "105618068881145",
-  "status": "PREPARED",
-  "metricool_id": null,
-  "uuid": null,
-  "plannerUrl": null,
+  "status": "PENDING",
+  "metricool_id": 458574280,
+  "uuid": "-4251696109768392323",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530741&openWithPostUuid=-4251696109768392323",
   "publicUrl": null,
-  "notes": "當日文章／JSON／索引回讀一致；發布前目的地已核對，當日待發清單與FB分析均無列。"
+  "notes": "當日文章／JSON／索引回讀一致；發布前目的地已核對，當日待發清單與FB分析均無列。",
+  "requested_at": "2026-12-08T07:06:29+08:00",
+  "scheduled_at": "2026-12-08T07:06:00+08:00",
+  "status_note": "提交與回查待發清單均PENDING，尚無PUBLISHED及實際FB publicUrl；不重建貼文。"
 }
