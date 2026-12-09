@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-10",
+  "timezone": "Asia/Taipei",
+  "search_cutoff": "2026-12-10T07:03:48+08:00",
+  "history": {
+    "article_count": 29,
+    "dates": "2026-11-11至2026-12-09",
+    "scope": "索引可取得的近30天文章，未確認未列索引的其他紀錄",
+    "dedup_keys": [
+      "original_x_url",
+      "github_owner_repo",
+      "tool_name"
+    ],
+    "result": "未發現相同X網址或專案條目；Gemini家族的新網站應用記更新"
+  },
+  "new_count": 2,
+  "updated_count": 1,
+  "items": [
+    {
+      "collected_date": "2026-12-10",
+      "window": "48h",
+      "verification": "已嘗試開啟X原始網址但不可讀；功能依實際讀取的官方／作者文件確認。未觀看X示範、未親自測試；應用例為本次提出的構想。",
+      "id": "canva-cora",
+      "title": "一份活動簡報，延伸成可編輯社群素材",
+      "tool": "Canva Cora",
+      "category": "設計／簡報／內容Agent",
+      "tags": [
+        "design",
+        "presentation",
+        "social-content",
+        "agent"
+      ],
+      "change": "new",
+      "problem": "活動介紹、簡報與社群貼文分開製作，資訊和視覺容易不一致。",
+      "summary": "Canva官方確認Cora能處理整套專案，製作原生、可編輯的Canva設計，並利用品牌素材與既有設計提供情境。功能正推出，不保證每個帳號已能使用。",
+      "steps": [
+        "登入Canva，在首頁或編輯器左上C按鈕開啟Cora；若尚未出現，依頁面加入候補，不假設已開通。",
+        "提供一份已確認的活動資料與自有品牌素材，要求產出5頁簡報及3則社群設計，列明受眾、日期、價格與禁止虛構的資訊。",
+        "逐項核對文字、費用、報名網址與圖片權利；直接編輯元素，修正後才匯出或交由既有發布流程處理。"
+      ],
+      "audience": "美業主理人、中小企業行銷人員、AI課程講師。",
+      "example": "把一場保養品成分識讀工作坊整理為課程簡報及FB輪播；不要求生成療效、銷量或學員成果。",
+      "cost": "官方列有免費與付費方案，Ultra僅付費方案提供；各模式實際額度、台灣價格未確認。",
+      "limitations": "逐步推出，帳號可用性須自行確認。自動檢查不能取代人工核對中文、報名資訊與內容事實。上傳素材及連接外部服務前先確認授權與隱私設定；不要提供顧客病歷或未同意的人像。",
+      "x": {
+        "author": "Canva",
+        "handle": "@canva",
+        "url": "https://x.com/canva/status/2130361856879624651",
+        "published_at": "2026-12-09T02:00:21+08:00",
+        "date_basis": "依X Snowflake ID換算；非原頁顯示日期",
+        "readable": false
+      },
+      "official_sources": [
+        "https://www.canva.com/canva-cora/",
+        "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+      ],
+      "github": [],
+      "github_note": "無；本次未確認Cora產品原始碼儲存庫，不以其他Canva專案代替。"
+    },
+    {
+      "collected_date": "2026-12-10",
+      "window": "48h",
+      "verification": "已嘗試開啟X原始網址但不可讀；功能依實際讀取的官方／作者文件確認。未觀看X示範、未親自測試；應用例為本次提出的構想。",
+      "id": "nano-banana-parallax",
+      "title": "把分層圖片做成有景深的品牌介紹頁",
+      "tool": "nano-banana-parallax（Gemini DemoLab）",
+      "category": "網站／圖像／Agent工作流",
+      "tags": [
+        "website",
+        "image",
+        "parallax",
+        "gemini",
+        "agent"
+      ],
+      "change": "update",
+      "update_basis": "既有Gemini工具家族的新應用；不同於已收錄的CLI、語音FAQ與一般圖像工作流。此技能為首次登錄。",
+      "problem": "品牌想用照片講故事，但單張圖缺乏可控景深與逐段閱讀安排。",
+      "summary": "Gemini團隊公開的技能將背景、中景、前景分層，組合成2.5D捲動網站；內容包含素材生成、RGBA處理與Playwright對比驗收。README明示不是Google正式支援產品。",
+      "steps": [
+        "閱讀google-gemini/demolab的README後，在支援的編碼Agent環境執行 npx skills add google-gemini/demolab --skill nano-banana-parallax。",
+        "依技能先規劃場景與文字留白；只在本機環境設定GEMINI_API_KEY，確認API費用後生成分層素材，不把金鑰放進網站或公開儲存庫。",
+        "依腳本指南安裝素材處理與Playwright依賴，檢查透明邊緣、手機版、文字對比及減少動態設定，再部署靜態檔。"
+      ],
+      "audience": "有網站開發協作資源的品牌、設計師與AI教學者。",
+      "example": "以自有瓶身與授權背景製作品牌原料、包裝及使用步驟介紹；不生成不存在的產地或健康效果。",
+      "cost": "技能程式Apache-2.0公開；素材生成需Gemini API，實際單價與免費額度未確認。部署費用另計。",
+      "limitations": "4K分層素材可能增加下載量與行動裝置負擔；須檢查文字可讀性及減少動態偏好。API於素材生成階段使用，依技能設計完成網站不需執行期API呼叫；仍須檢查實際輸出未含金鑰。",
+      "x": {
+        "author": "genevieve",
+        "handle": "@genevieve__h",
+        "url": "https://x.com/genevieve__h/status/2130348417347948565",
+        "published_at": "2026-12-09T01:06:57+08:00",
+        "date_basis": "依X Snowflake ID換算；非原頁顯示日期",
+        "readable": false
+      },
+      "official_sources": [
+        "https://github.com/google-gemini/demolab/blob/main/README.md",
+        "https://github.com/google-gemini/demolab/blob/main/skills/nano-banana-parallax/SKILL.md",
+        "https://github.com/google-gemini/demolab/blob/main/LICENSE"
+      ],
+      "github": [
+        "https://github.com/google-gemini/demolab"
+      ],
+      "license": "Apache-2.0，已實際讀取LICENSE；不涵蓋Gemini API服務或另行提供的素材權利。"
+    },
+    {
+      "collected_date": "2026-12-10",
+      "window": "48h",
+      "verification": "已嘗試開啟X原始網址但不可讀；功能依實際讀取的官方／作者文件確認。未觀看X示範、未親自測試；應用例為本次提出的構想。",
+      "id": "hy3d-polygen-3",
+      "title": "將高面數展示模型整理成可檢查的低模",
+      "tool": "Hy3D PolyGen 3.0",
+      "category": "3D／API自動化",
+      "tags": [
+        "3d",
+        "api",
+        "retopology",
+        "product-visual"
+      ],
+      "change": "new",
+      "problem": "掃描或生成模型面數太多，不利於網頁展示、材質修改與後續動畫。",
+      "summary": "騰訊雲官方文件提供Mesh 3.0模型減面及Flash Image 3.0圖生低模介面，可指定100至60000面。四邊面需要明確設定quadrilateral，預設是triangle；不將宣傳的最快秒數當成本次測速。",
+      "steps": [
+        "先選授權素材：既有GLB／OBJ／FBX用Mesh 3.0；圖片用Flash Image 3.0。依官方文件建立TokenHub API Key並確認帳戶權限與計費。",
+        "以官方 /v1/api/3d/submit 提交一件任務，設定model、可供服務讀取的素材URL、num_of_faces；要四邊面須設 polygon_type:quadrilateral。",
+        "保存回傳id，以 /v1/api/3d/query 查到completed後下載結果，檢查孔洞、輪廓、尺寸與布線。結果網址有效1天，記得保存。"
+      ],
+      "audience": "具API或3D操作能力的商品展示團隊、AI講師。",
+      "example": "將有權使用的展示瓶模型整理成6000面與12000面兩版，比較載入量及外形損失；不是已完成的效能案例。",
+      "cost": "實際價格與免費額度未確認；查詢結果有result_credit_consumed欄位。文件的範例數字不作為定價。",
+      "limitations": "預設並行數1；Mesh輸入最高200萬面、150MB。需把素材交由雲端處理，不公開顧客或機密模型作為測試網址。單圖推斷不保證背面幾何正確；商用權利仍需確認。",
+      "x": {
+        "author": "Tencent Hunyuan",
+        "handle": "@TencentHunyuan",
+        "url": "https://x.com/TencentHunyuan/status/2130603359417541069",
+        "published_at": "2026-12-09T18:00:00+08:00",
+        "date_basis": "依X Snowflake ID換算；非原頁顯示日期",
+        "readable": false
+      },
+      "official_sources": [
+        "https://cloud.tencent.com/document/product/1823/141534",
+        "https://cloud.tencent.com/document/product/1823/141651"
+      ],
+      "github": [],
+      "github_note": "無；本次未確認PolyGen 3.0官方儲存庫，不以舊版Hunyuan3D專案代替。"
+    }
+  ],
+  "facebook_draft": "AI做完之後，怎麼交付？三個實用工作流\nAurevia AI 工具應用情報庫｜2026-12-10\n\n① Canva Cora：把同一份活動資料，延伸成簡報與社群設計，元素仍可編輯。交代受眾與品牌素材，再核對日期和價格，不讓AI虛構資訊。功能逐步推出。\n② nano-banana-parallax：網站技能把前、中、背景分層做出捲動景深。適合品牌故事頁；上線前要驗收手機文字、透明邊緣與減少動態設定。API費用另計，金鑰不能放進網站。\n③ PolyGen 3.0：將高面數模型整理成較輕的展示素材。先拿自有模型做兩種面數，比較輪廓與載入量；API預設三角面，要四邊面必須另設參數。\n\n最值得先試Cora：拿一場已確認的工作坊，要求5頁簡報與3則社群設計，驗收日期、費用和報名連結是否一致。以上為應用建議，均未實測。\n\n三項X分享均在近48小時；原頁不可讀，功能已查官方或作者文件。\nhttps://x.com/canva/status/2130361856879624651\nhttps://x.com/genevieve__h/status/2130348417347948565\nhttps://x.com/TencentHunyuan/status/2130603359417541069\n完整步驟與GitHub資源：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-10.md\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具 #美業內容 #AI教學"
+}
