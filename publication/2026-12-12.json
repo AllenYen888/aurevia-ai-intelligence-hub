@@ -6,10 +6,10 @@
   "github_readback_verified": true,
   "brand_id": "7530741",
   "facebook_page_id": "105618068881145",
-  "status": "PREPARED",
-  "metricool_id": null,
-  "uuid": null,
-  "planner_url": null,
+  "status": "PENDING",
+  "metricool_id": 464636349,
+  "uuid": "-6708203330798860814",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7530741&openWithPostUuid=-6708203330798860814",
   "facebook_public_url": null,
   "new_count": 1,
   "updated_count": 0,
@@ -17,5 +17,11 @@
     "scheduled": 0,
     "feed_analytics_rows": 0
   },
-  "note": "合格1項；官方文件已讀、X原頁不可讀、未實測。"
+  "note": "合格1項；官方文件已讀、X原頁不可讀、未實測。",
+  "publication_date": {
+    "dateTime": "2026-12-12T07:09:00",
+    "timezone": "Asia/Taipei"
+  },
+  "requested_publication_date": "2026-12-12T07:09:44+08:00",
+  "last_checked_utc": "2026-12-11 23:08:00 UTC"
 }
