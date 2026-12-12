@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-13",
+  "timezone": "Asia/Taipei",
+  "article_path": "daily/2026/12/2026-12-13.md",
+  "data_path": "data/2026-12-13.json",
+  "article_readback_verified": true,
+  "index_readback_verified": true,
+  "brand_id": "7530741",
+  "facebook_page_id": "105618068881145",
+  "status": "PREPARED",
+  "metricool_id": null,
+  "metricool_uuid": null,
+  "planner_url": null,
+  "public_url": null,
+  "duplicate_check": {
+    "scheduled_posts": 0,
+    "facebook_feed_rows": 0
+  },
+  "text": "【教學影片、配樂、片頭：今天可研究的3個 AI 工作流程】\n2026/12/13｜搜尋截止 07:07（台灣時間）\n\n① GPT-6.3 Astra：官方確認影音理解能力。先拿自有30秒教學片，請它按時間碼整理動作、口語說明與不確定處，再逐段回看。適合美業講師整理教學重點；別直接把模型判讀當作正確答案。\n\n② ACE Music V1 Flash：可在本機依描述製作音樂。先確認硬體與授權，再試做20秒無人聲草稿，最後人工試聽。程式碼採 Apache-2.0，模型權重另有社群授權，不能把「可下載」當成任何用途都免費。\n\n③ OpenShanshui：用 AI 山水畫搭配程式鏡頭，提供瀏覽器預覽與 Blender 流程。可先預覽，再修改自己的課程片頭；附帶配樂與品牌標誌不在 MIT 授權內，發布前要替換。\n\n最值得先研究①：能從現有教學素材開始，較容易人工比對。以上都未親自實測；三則 X 原文此次無法讀取，功能依官方公告及 README 交叉核對，應用例為規劃建議。\n\n完整步驟、限制與 GitHub 專案入口：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-13.md\nX 原始來源：\nhttps://x.com/OpenAI/status/2131466959531442389\nhttps://x.com/acemusicAI/status/2131437607804391816\nhttps://x.com/DerekNee/status/2131346725185175783\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具應用 #美業教學 #開源資源"
+}
