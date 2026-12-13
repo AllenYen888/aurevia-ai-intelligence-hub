@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-14",
+  "article_path": "daily/2026/12/2026-12-14.md",
+  "data_path": "data/2026-12-14.json",
+  "timezone": "Asia/Taipei",
+  "brand_id": "7530741",
+  "facebook_page_id": "105618068881145",
+  "status": "PREPARED",
+  "article_readback_verified": true,
+  "data_readback_verified": true,
+  "index_readback_verified": true,
+  "metricool_id": null,
+  "metricool_uuid": null,
+  "planner_url": null,
+  "public_url": null,
+  "text": "【讓 AI 作品能修改、情報能回查：3個工作流】\n2026/12/14｜搜尋截止06:59（台灣時間）\n\n① explainer-video：以程式繪製解說動畫。把服務寫成三段腳本，產生25秒直式預覽，再檢查繁中字型與字幕。免影片生成API，不代表程式助手與運算完全免費。\n\n② RustScrapling：將公開網頁整理成Markdown，適合比較工具文件。抓一份官方文件，對原頁核對後才交AI摘要。X讀取依賴外部服務，不能保證每次成功；空白或錯誤就應停止該筆收錄。\n\n③ LayerFS 2.0：讓Agent改稿保留分支與提交歷史。先用可丟棄的草稿測試，不搬正式資料；官方明示部分發布驗收未執行、尚不主張斷電耐久性，重要檔案要另存。\n\n先研究①：從熟悉的服務流程做短片，較容易驗收。以上未實測；X原頁本次不可讀，功能依作者README核對。①採12/7指南、延伸7天；②③來源為12/12。\n\n完整步驟、授權與GitHub入口：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-14.md\nX來源：\nhttps://x.com/AveryRunsAI/status/2129862667384897708\nhttps://x.com/inoino65536/status/2131676769984155760\nhttps://x.com/yifanxu_ephai/status/2131705629085499741\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具應用 #美業教學 #Agent工作流"
+}
