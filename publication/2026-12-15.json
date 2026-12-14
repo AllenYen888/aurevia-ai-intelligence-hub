@@ -8,10 +8,16 @@
   "article_readback_verified": true,
   "data_readback_verified": true,
   "index_readback_verified": true,
-  "status": "PREPARED",
-  "metricool_id": null,
-  "metricool_uuid": null,
-  "planner_url": null,
+  "status": "PENDING",
+  "metricool_id": 468593989,
+  "metricool_uuid": "-9035708162116337359",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7530741&openWithPostUuid=-9035708162116337359",
   "public_url": null,
-  "text": "【網站做好了，為什麼看起來還是拼拼湊湊？】\n2026/12/15｜搜尋截止07:04（台灣時間）\n\n有時問題出在小圖示：預約、課程、聯絡各用一套線條，白底正常，換深色背景卻看不清。今天情報庫收錄 Icon Design，研究如何讓AI程式助手沿用現有圖示風格，再補上缺少的SVG。\n\n可以從一個小任務開始：\n① 在測試專案依作者README安裝，先讓助手讀現有圖示，不急著整套重畫。\n② 請它補做「預約、課程、聯絡」三個圖示，保留繁中標籤；同組線條粗細與視覺重量一致。\n③ 要求16px、24px及明暗背景的並排預覽，自己檢查置中、辨識度與文字對齊，通過後才放回網站。\n\n美業工作室可先用在預約頁；課程老師可用在課程導覽。驗收目標很具體：使用者能看懂，放在一起不突兀。這是應用構想，尚未實測，也不代表能自動完成整套品牌識別。\n\n程式與文件採MIT，AI助手用量另計；若會讀取網站原始碼，先移除客戶資料與金鑰。現有圖庫也要保留原授權。\n\n今天近48小時候選不足，採12/10作者貼文延伸至7天。X原頁本次無法讀取，功能以作者README核對，不以轉述當作看過示範。\n\n完整步驟與授權：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-15.md\n作者專案：\nhttps://github.com/Jaksenc/icon-design\nX來源：\nhttps://x.com/jaksen/status/2130857498949169598\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具應用 #美業網站 #SVG"
+  "text": "【網站做好了，為什麼看起來還是拼拼湊湊？】\n2026/12/15｜搜尋截止07:04（台灣時間）\n\n有時問題出在小圖示：預約、課程、聯絡各用一套線條，白底正常，換深色背景卻看不清。今天情報庫收錄 Icon Design，研究如何讓AI程式助手沿用現有圖示風格，再補上缺少的SVG。\n\n可以從一個小任務開始：\n① 在測試專案依作者README安裝，先讓助手讀現有圖示，不急著整套重畫。\n② 請它補做「預約、課程、聯絡」三個圖示，保留繁中標籤；同組線條粗細與視覺重量一致。\n③ 要求16px、24px及明暗背景的並排預覽，自己檢查置中、辨識度與文字對齊，通過後才放回網站。\n\n美業工作室可先用在預約頁；課程老師可用在課程導覽。驗收目標很具體：使用者能看懂，放在一起不突兀。這是應用構想，尚未實測，也不代表能自動完成整套品牌識別。\n\n程式與文件採MIT，AI助手用量另計；若會讀取網站原始碼，先移除客戶資料與金鑰。現有圖庫也要保留原授權。\n\n今天近48小時候選不足，採12/10作者貼文延伸至7天。X原頁本次無法讀取，功能以作者README核對，不以轉述當作看過示範。\n\n完整步驟與授權：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-15.md\n作者專案：\nhttps://github.com/Jaksenc/icon-design\nX來源：\nhttps://x.com/jaksen/status/2130857498949169598\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具應用 #美業網站 #SVG",
+  "requested_publication_time": "2026-12-15T07:07:25+08:00",
+  "scheduled_publication_time": {
+    "dateTime": "2026-12-15T07:07:00",
+    "timezone": "Asia/Taipei"
+  },
+  "verification_note": "提交後回查找到同一則；PENDING代表已排程，未確認發布。"
 }
