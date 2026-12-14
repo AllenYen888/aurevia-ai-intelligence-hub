@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-15",
+  "timezone": "Asia/Taipei",
+  "search_cutoff": "2026-12-15T07:04:33+08:00",
+  "history_records_read": 29,
+  "history_scope": "索引可取得紀錄；未確認未列索引資料",
+  "new_count": 1,
+  "update_count": 0,
+  "items": [
+    {
+      "id": "jaksenc-icon-design",
+      "change_type": "new",
+      "date": "2026-12-15",
+      "tags": [
+        "SVG",
+        "品牌網站",
+        "Agent技能",
+        "介面設計"
+      ],
+      "title": "讓預約網站的圖示維持一致",
+      "tool": "Icon Design",
+      "category": "圖像／SVG／Agent設計技能",
+      "problem": "AI做出的網站圖示線條不一、視覺偏心，或在深色背景看不清。",
+      "summary": "作者README描述先讀現有圖示系統、補畫缺少的SVG，再於明暗背景與實際尺寸檢查。適合網站介面圖示；不是一鍵產生完整品牌識別。",
+      "steps": [
+        "在測試專案目錄依README執行 npx skills add Jaksenc/icon-design（不加-g只安裝於該專案）。",
+        "請程式助手先讀現有圖示，補做「預約、課程、聯絡」等缺少項目，並保留文字標籤。",
+        "要求並人工查看16px與24px、明暗背景下的並排預覽，確認線條、置中與語意，再整合網站。"
+      ],
+      "audience": "美業預約網站維護者、課程網站設計師、使用程式助手的中小企業。",
+      "example": "替美容工作室預約頁補上課程、日期、聯絡三種同系列圖示，保留繁中標籤；此為應用構想，未產生或測試成品。",
+      "cost": "程式與文件MIT授權；AI程式助手訂閱／用量另計，實際免費額度未確認。",
+      "limitations_privacy": "本機SVG檢查不代表AI繪製全程離線；使用雲端助手時先移除客戶資料、金鑰與非必要私有內容。小圖示仍須人工檢查可辨識性，外部圖庫另依各自授權。",
+      "x_source": {
+        "author": "Jaksen",
+        "handle": "@jaksen",
+        "url": "https://x.com/jaksen/status/2130857498949169598",
+        "published_at": "2026-12-10T10:49:51+08:00",
+        "date_basis": "X貼文ID時間戳換算Asia/Taipei，未從原頁直接核對",
+        "window": "7天延伸",
+        "readable": false
+      },
+      "official_sources": [
+        "https://github.com/Jaksenc/icon-design/blob/main/README.md",
+        "https://github.com/Jaksenc/icon-design/blob/main/LICENSE"
+      ],
+      "github_url": "https://github.com/Jaksenc/icon-design",
+      "license": "MIT；已讀作者LICENSE。外部圖庫、字體及AI服務仍各依條款。",
+      "verification_status": "X原始網址已嘗試開啟但不可讀；作者README與LICENSE已讀；未親自安裝、生成或測試。操作與應用例為本次推論。",
+      "collected_date": "2026-12-15"
+    }
+  ],
+  "facebook_text": "【網站做好了，為什麼看起來還是拼拼湊湊？】\n2026/12/15｜搜尋截止07:04（台灣時間）\n\n有時問題出在小圖示：預約、課程、聯絡各用一套線條，白底正常，換深色背景卻看不清。今天情報庫收錄 Icon Design，研究如何讓AI程式助手沿用現有圖示風格，再補上缺少的SVG。\n\n可以從一個小任務開始：\n① 在測試專案依作者README安裝，先讓助手讀現有圖示，不急著整套重畫。\n② 請它補做「預約、課程、聯絡」三個圖示，保留繁中標籤；同組線條粗細與視覺重量一致。\n③ 要求16px、24px及明暗背景的並排預覽，自己檢查置中、辨識度與文字對齊，通過後才放回網站。\n\n美業工作室可先用在預約頁；課程老師可用在課程導覽。驗收目標很具體：使用者能看懂，放在一起不突兀。這是應用構想，尚未實測，也不代表能自動完成整套品牌識別。\n\n程式與文件採MIT，AI助手用量另計；若會讀取網站原始碼，先移除客戶資料與金鑰。現有圖庫也要保留原授權。\n\n今天近48小時候選不足，採12/10作者貼文延伸至7天。X原頁本次無法讀取，功能以作者README核對，不以轉述當作看過示範。\n\n完整步驟與授權：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-15.md\n作者專案：\nhttps://github.com/Jaksenc/icon-design\nX來源：\nhttps://x.com/jaksen/status/2130857498949169598\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具應用 #美業網站 #SVG"
+}
