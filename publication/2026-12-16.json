@@ -8,10 +8,16 @@
   "article_readback_verified": true,
   "data_readback_verified": true,
   "index_readback_verified": true,
-  "status": "PREPARED",
-  "metricool_id": null,
-  "metricool_uuid": null,
-  "planner_url": null,
+  "status": "PENDING",
+  "metricool_id": 470318733,
+  "metricool_uuid": "-5836802661285543642",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7530741&openWithPostUuid=-5836802661285543642",
   "public_url": null,
-  "text": "【AI會操作電腦，也能幫角色動起來：先驗收再上線】\n2026/12/16｜搜尋截止07:07（台灣時間）\n\n今天情報庫收錄兩項，不湊三項：\n\n① DeepSeek-V4.1-Flash-1214：官方更新強化Agent與電腦操作，DSH提供逐App授權。可先用測試日曆：開啟一個測試程式，請AI列出下週活動，再人工對照。先做唯讀任務，別一開始就放行發文、付款或刪除資料。模型、執行工具與授權需要配合，接上API不等於直接會操作電腦。\n\n② Live2D From Image：把自有正面角色圖經分層、對齊與綁定，配合PSD2Live匯出動態角色。課程老師可研究原創角色的課前介紹：先確認圖像權利，再看分層重疊，最後測轉頭、眨眼與說話。瀏覽器看起來正常，也還要在實際使用App檢查。\n\n最值得先研究①：用一個不含個資的測試任務，比較容易看出是否真的完成。②需要更多安裝與美術調整；技能程式採MIT，但附帶E-chan角色不在授權內。\n\n以上未親自實測，應用例為規劃建議；兩則X原頁本次不可讀，功能以官方文件和作者README核對。①來源12/14，②為12/13、延伸7天。費用與免費額度未確認，請先核對再投入。\n\n完整步驟、限制及GitHub入口：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-16.md\nX來源：\nhttps://x.com/deepseek_ai/status/2132452693746864478\nhttps://x.com/shino_ojisan/status/2132136174231900539\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具應用 #美業教學 #Agent"
+  "text": "【AI會操作電腦，也能幫角色動起來：先驗收再上線】\n2026/12/16｜搜尋截止07:07（台灣時間）\n\n今天情報庫收錄兩項，不湊三項：\n\n① DeepSeek-V4.1-Flash-1214：官方更新強化Agent與電腦操作，DSH提供逐App授權。可先用測試日曆：開啟一個測試程式，請AI列出下週活動，再人工對照。先做唯讀任務，別一開始就放行發文、付款或刪除資料。模型、執行工具與授權需要配合，接上API不等於直接會操作電腦。\n\n② Live2D From Image：把自有正面角色圖經分層、對齊與綁定，配合PSD2Live匯出動態角色。課程老師可研究原創角色的課前介紹：先確認圖像權利，再看分層重疊，最後測轉頭、眨眼與說話。瀏覽器看起來正常，也還要在實際使用App檢查。\n\n最值得先研究①：用一個不含個資的測試任務，比較容易看出是否真的完成。②需要更多安裝與美術調整；技能程式採MIT，但附帶E-chan角色不在授權內。\n\n以上未親自實測，應用例為規劃建議；兩則X原頁本次不可讀，功能以官方文件和作者README核對。①來源12/14，②為12/13、延伸7天。費用與免費額度未確認，請先核對再投入。\n\n完整步驟、限制及GitHub入口：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-16.md\nX來源：\nhttps://x.com/deepseek_ai/status/2132452693746864478\nhttps://x.com/shino_ojisan/status/2132136174231900539\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具應用 #美業教學 #Agent",
+  "requested_publication_time": "2026-12-16T07:10:25+08:00",
+  "scheduled_publication_time": {
+    "dateTime": "2026-12-16T07:10:00",
+    "timezone": "Asia/Taipei"
+  },
+  "verification_note": "回查找到同一則貼文，PENDING僅表示已排程，未確認發布。"
 }
