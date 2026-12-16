@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-17",
+  "timezone": "Asia/Taipei",
+  "article_path": "daily/2026/12/2026-12-17.md",
+  "article_url": "https://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-17.md",
+  "brand_id": "7530741",
+  "facebook_page_id": "105618068881145",
+  "status": "PREPARED",
+  "metricool_id": null,
+  "uuid": null,
+  "plannerUrl": null,
+  "publicUrl": null,
+  "article_readback_verified": true,
+  "data_readback_verified": true,
+  "facebook_text": "【AI做完素材，還要能修改、能檢查】\n\nAurevia AI 工具應用情報庫｜2026-12-17\n資料搜尋截止：台灣時間07:05。今天保留兩項官方文件可佐證的新應用，不湊三項；X原頁不可讀，以下均未親自實測。\n\n① 配樂接近需求，不必整首重來\nLyria 4／Flow Music支援音訊參考及區段、分軌修改。可用自己的旋律錄音，設定樂器產出草稿，再只調整一處。例如教學配樂降低鼓聲後，人工聽是否遮住旁白。各入口功能不同，人聲上傳有地區限制，費用及台灣可用性未確認。\n\n② 3D道具先檢查，再談列印\nTripo H3.5新增列印檢查流程。先用原創角色圖生成模型、設定目標尺寸，再跑Check Printability，查看薄壁、破洞等問題；修復後仍須重查與切片覆核。免費帳號可生成、檢查，不能匯出H3.5；生成30 credits，Auto Fix另需10 credits。\n\n最值得先試Tripo的檢查：用自有吉祥物草圖，驗證縮小後細部是否太薄，記錄問題後再決定是否付費匯出。\n\n完整步驟、限制及GitHub資源入口：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-17.md\n\nX入口（功能以文內官方文件為準）：\nhttps://x.com/Google/status/2132899564579393575\nhttps://x.com/tripoai/status/2132853203347587244\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具應用 #美業內容 #AI教學",
+  "note": "當日排程查詢為空；僅提交一次，結果未知不重建。"
+}
