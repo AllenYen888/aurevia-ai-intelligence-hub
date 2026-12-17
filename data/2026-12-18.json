@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-18",
+  "timezone": "Asia/Taipei",
+  "search_cutoff": "2026-12-18T06:56:54+08:00",
+  "history": {
+    "window_start": "2026-11-19",
+    "indexed_articles_read": 29,
+    "full_unindexed_history_verified": false,
+    "keys": [
+      "X URL",
+      "GitHub owner/repo",
+      "tool_name"
+    ],
+    "note": "已比對索引可取得29篇，未確認未列索引紀錄。"
+  },
+  "counts": {
+    "new": 2,
+    "updated": 1
+  },
+  "items": [
+    {
+      "id": "meta-muse-video-2-edit",
+      "tool_name": "Meta Muse Video 2",
+      "title": "短片改稿時，先固定長度、比例與原音",
+      "category": "影片／編修／教學",
+      "tags": [
+        "影片",
+        "美業內容",
+        "改稿"
+      ],
+      "change_type": "new",
+      "problem": "影片改風格後，長度、原音或品牌細節可能一起改變，難以驗收。",
+      "summary": "官方API提供參考影片編修與接續；單段4–30秒。編修輸出的長度與比例取自duration及ratio，並非自動沿用輸入片。",
+      "steps": [
+        "準備10秒、720×1280、24fps的自有MP4；透過已獲權限的Meta Model API上傳，設model為muse-video-2.0。",
+        "以reference_videos指定影片，duration設10、ratio設9:16；提示只改一項視覺風格並要求保留原音。",
+        "查詢工作到completed後下載，比對產品字樣、人物、秒數與聲音；需原音完全一致時另把原音軌接回。"
+      ],
+      "audience": "美業內容製作者、AI影片老師、具API操作能力的團隊",
+      "example": "建議案例：將自製10秒課程場景轉成水彩風格，僅作概念預覽；逐格檢查產品標籤，不把變造字樣當實際商品。未實測。",
+      "cost": "API輸出每秒US$0.08，輸入影片每秒亦US$0.08。10秒輸入＋10秒輸出估US$1.60／次；免費額度未確認，不含其他服務費。",
+      "limitations_privacy": "角色與聲音未必完全一致；API不適用零資料保留，完成影片保留30天。僅用自有或已授權素材；台灣帳號當次開通狀態未實測。",
+      "x_source": {
+        "author": "AI at Meta",
+        "handle": "@AIatMeta",
+        "url": "https://x.com/AIatMeta/status/2133626130967965841",
+        "posted_at": "2026-12-18T02:11:25+08:00",
+        "date_basis": "貼文ID時間換算Asia/Taipei；未從X原頁核驗",
+        "read_status": "已實際嘗試開啟，原頁不可讀；未閱讀原文、未觀看示範"
+      },
+      "search_window": "48h",
+      "official_sources": [
+        "https://research.meta.ai/blog/muse-video2-and-image2",
+        "https://dev.meta.ai/docs/muse-video",
+        "https://dev.meta.ai/docs/pricing-rate-limits"
+      ],
+      "official_announcement_date": "2026-12-16",
+      "github_url": null,
+      "github_note": "無；未查明本模型官方GitHub儲存庫。",
+      "license_info": null,
+      "verification_status": "官方公告、API及定價頁已讀；X不可讀；未生成影片，步驟與案例為應用建議。",
+      "collected_at": "2026-12-18T06:56:54+08:00"
+    },
+    {
+      "id": "comfy-tatami-pbr",
+      "tool_name": "Comfy Tatami／ComfyUI",
+      "title": "把平面材質圖交接成3D材質貼圖",
+      "category": "圖像／3D材質／開放權重",
+      "tags": [
+        "3D",
+        "材質",
+        "ComfyUI"
+      ],
+      "change_type": "update",
+      "update_reason": "Comfy工具家族的新材質估計模型，異於12/09 Comfy Agent與12/01製片畫布。",
+      "problem": "品牌場景已有材質參考圖，卻缺少3D軟體使用的表面材質貼圖。",
+      "summary": "官方模型由平面材質圖估計底色、法線、高度、粗糙度與環境遮蔽五張貼圖；搭配無縫平鋪節點，可交由Blender等3D工具呈現。",
+      "steps": [
+        "更新Comfy Desktop至1.3.0以上，進Apps搜尋Texture Generator，依需求下載模型。",
+        "先使用自有平拍木紋或布紋圖作輸入，選Image to Material並執行Make material。",
+        "將輸出交入3D材質流程，以不同光線檢查反光與接縫；有金屬部分須另製金屬度貼圖。"
+      ],
+      "audience": "品牌視覺設計師、3D場景製作者、進階AI教學者",
+      "example": "建議案例：替美容空間概念圖的木質展示台製作材質，先比較同一材質在兩種光線的表現；不是實際建材效果保證。未實測。",
+      "cost": "權重可下載；本機硬體、儲存與用電成本另計。雲端價錢／免費額度未確認。",
+      "limitations_privacy": "針對平面材質，不適合整張室內場景；本版不預測金屬度。硬體效能未實測，不保證24GB筆電順跑；機密紋樣使用雲端前確認資料條款。",
+      "x_source": {
+        "author": "ComfyUI",
+        "handle": "@ComfyUI",
+        "url": "https://x.com/ComfyUI/status/2133300358457999598",
+        "posted_at": "2026-12-17T04:36:54+08:00",
+        "date_basis": "貼文ID時間換算Asia/Taipei；未從X原頁核驗",
+        "read_status": "已實際嘗試開啟，原頁不可讀；未閱讀原文、未觀看示範"
+      },
+      "search_window": "48h",
+      "official_sources": [
+        "https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
+        "https://comfy.org/comfy-tatami/"
+      ],
+      "official_announcement_date": "2026-12-16（官方部落格）",
+      "github_url": "https://github.com/Comfy-Org/ComfyUI",
+      "github_note": "官方執行框架；不是Tatami權重庫。官方公告的權重入口為https://huggingface.co/Comfy-Org/Comfy-Tatami，模型卡原頁本次不可讀。",
+      "license_info": {
+        "model_weights": "官方公告列Apache-2.0；模型卡本次不可讀，底模及其他生成模型條款另查。",
+        "runtime": "官方ComfyUI儲存庫標示GPL-3.0，與模型權重授權分開。"
+      },
+      "verification_status": "官方公告及產品頁已讀；執行框架所屬已核對。X與模型卡不可讀；未安裝、未生成材質。",
+      "collected_at": "2026-12-18T06:56:54+08:00"
+    },
+    {
+      "id": "saadkamal-opensky",
+      "tool_name": "Opensky",
+      "title": "桌面Agent先做無帳號基本檢查，再接模型",
+      "category": "Agent／桌面自動化／開源",
+      "tags": [
+        "Agent",
+        "桌面工作流",
+        "本機"
+      ],
+      "change_type": "new",
+      "problem": "直接交付複雜桌面任務，容易混淆安裝、權限、模型連線與操作失誤。",
+      "summary": "作者README提供桌面助理及免模型的內建指令測試；可先驗證基礎操作，再挑選本機或雲端模型。這項收錄是近期分享，不宣稱今日首次發布。",
+      "steps": [
+        "由作者GitHub下載適用系統版本，依設定流程檢查權限；首次可選Decide later暫不接模型。",
+        "輸入label Hello，再輸入open downloads，確認標示與開啟下載資料夾；這只驗證內建指令。",
+        "練習Stop，再於測試桌面接所選模型，只做單一步驟並逐項核准；確認資料傳送對象後才加入真實工作。"
+      ],
+      "audience": "想建立桌面AI工作流的中小企業主與AI教學者",
+      "example": "建議案例：老師以測試資料夾示範「內建指令成功」與「AI理解任務成功」是兩種驗收，不直接操作真實客戶名單。未實測。",
+      "cost": "程式免費；使用雲端模型依供應商計費，ChatGPT路徑消耗方案額度。無帳號內建指令不需模型API；各模型免費額度未確認。",
+      "limitations_privacy": "可操作桌面，模型可能誤判視窗；測試時關閉私密頁、在場監看。Live模式可能傳送麥克風與主畫面，選本機模式不能推論所有連線皆離線；Stop無法撤銷已發生操作。",
+      "x_source": {
+        "author": "Saad Kamal",
+        "handle": "@saadkamal",
+        "url": "https://x.com/saadkamal/status/2132620847311716805",
+        "posted_at": "2026-12-15T07:36:46+08:00",
+        "date_basis": "貼文ID時間換算Asia/Taipei；未從X原頁核驗",
+        "read_status": "已實際嘗試開啟，原頁不可讀；未閱讀原文、未觀看示範"
+      },
+      "search_window": "7d_extension",
+      "official_sources": [
+        "https://github.com/saadkamal/opensky",
+        "https://github.com/saadkamal/opensky/blob/main/SECURITY.md",
+        "https://github.com/saadkamal/opensky/blob/main/LICENSE"
+      ],
+      "github_url": "https://github.com/saadkamal/opensky",
+      "github_note": "作者帳號與儲存庫一致；README連到同一作者專案網站。",
+      "license_info": {
+        "software": "MIT；已讀LICENSE，模型與外部服務條款另計。"
+      },
+      "verification_status": "作者README、SECURITY.md與MIT授權已讀；X不可讀；未安裝或操作桌面，未驗證其效能宣稱。",
+      "collected_at": "2026-12-18T06:56:54+08:00"
+    }
+  ],
+  "facebook_draft": "【AI素材要能驗收，桌面Agent要能停止】\n\nAurevia AI 工具應用情報庫｜2026-12-18\n截止06:56（台灣時間）。X原頁不可讀，官方文件已查核，均未實測。Opensky採7天延伸，其餘近48小時。\n\n① Muse Video 2｜短片只改一件事\n自有10秒影片改風格，固定比例並保留原音，再檢查字樣。API輸入、輸出各每秒US$0.08；10秒進出估US$1.60。\n\n② Comfy Tatami｜材質圖變3D貼圖\n平拍木紋圖交給Texture Generator，再進3D軟體檢查接縫。不產生金屬度，不適用整張室內照。\n\n③ Opensky｜先檢查，再接模型\n安裝後暫不接AI，先試label Hello、open downloads與Stop。這只驗證內建操作；接雲端前關閉私密視窗。\n\n先試第三項：分清基本操作與AI任務驗收，再加入真實工作。\n\n完整步驟與官方來源：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-18.md\n作者專案：\nhttps://github.com/saadkamal/opensky\nX原始入口：\nhttps://x.com/AIatMeta/status/2133626130967965841\nhttps://x.com/ComfyUI/status/2133300358457999598\nhttps://x.com/saadkamal/status/2132620847311716805\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具應用 #美業AI #工作流",
+  "review": {
+    "source_verification": "官方／作者正文已讀，X原頁均不可讀；未實測。",
+    "claims": "不使用效能排行或逆向新聞當成驗證；不承諾醫療、收入或零成本。",
+    "destination": "僅指定GitHub庫與Metricool Facebook專頁。"
+  }
+}
