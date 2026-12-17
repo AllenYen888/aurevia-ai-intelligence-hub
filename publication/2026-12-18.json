@@ -6,13 +6,19 @@
   "brand_id": "7530741",
   "facebook_page_id": "105618068881145",
   "brand_name": "演鏡哥 美業文案創客",
-  "status": "PREPARED",
-  "metricool_id": null,
-  "uuid": null,
-  "plannerUrl": null,
+  "status": "PENDING",
+  "metricool_id": 473659622,
+  "uuid": "-1364457328540432334",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530741&openWithPostUuid=-1364457328540432334",
   "publicUrl": null,
   "article_readback_verified": true,
   "data_readback_verified": true,
   "facebook_text": "【AI素材要能驗收，桌面Agent要能停止】\n\nAurevia AI 工具應用情報庫｜2026-12-18\n截止06:56（台灣時間）。X原頁不可讀，官方文件已查核，均未實測。Opensky採7天延伸，其餘近48小時。\n\n① Muse Video 2｜短片只改一件事\n自有10秒影片改風格，固定比例並保留原音，再檢查字樣。API輸入、輸出各每秒US$0.08；10秒進出估US$1.60。\n\n② Comfy Tatami｜材質圖變3D貼圖\n平拍木紋圖交給Texture Generator，再進3D軟體檢查接縫。不產生金屬度，不適用整張室內照。\n\n③ Opensky｜先檢查，再接模型\n安裝後暫不接AI，先試label Hello、open downloads與Stop。這只驗證內建操作；接雲端前關閉私密視窗。\n\n先試第三項：分清基本操作與AI任務驗收，再加入真實工作。\n\n完整步驟與官方來源：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-18.md\n作者專案：\nhttps://github.com/saadkamal/opensky\nX原始入口：\nhttps://x.com/AIatMeta/status/2133626130967965841\nhttps://x.com/ComfyUI/status/2133300358457999598\nhttps://x.com/saadkamal/status/2132620847311716805\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具應用 #美業AI #工作流",
-  "note": "發布前當日GitHub文章與publication無既有紀錄，Metricool待發布清單及當日feed查詢為空；僅提交一次。"
+  "note": "發布前當日GitHub文章與publication無既有紀錄，Metricool待發布清單及當日feed查詢為空；僅提交一次。",
+  "requested_publication_at": "2026-12-18T07:01:26+08:00",
+  "scheduled_at": "2026-12-18T07:01:00+08:00",
+  "providers": [
+    "facebook"
+  ],
+  "text_readback_verified": true
 }
