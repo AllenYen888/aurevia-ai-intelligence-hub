@@ -6,13 +6,19 @@
   "brand_id": "7530741",
   "facebook_page_id": "105618068881145",
   "brand_name": "演鏡哥 美業文案創客",
-  "status": "PREPARED",
-  "metricool_id": null,
-  "uuid": null,
-  "plannerUrl": null,
+  "status": "PENDING",
+  "metricool_id": 475263442,
+  "uuid": "-5748149113825047997",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530741&openWithPostUuid=-5748149113825047997",
   "publicUrl": null,
   "article_readback_verified": true,
   "data_readback_verified": true,
   "facebook_text": "【讓AI產出，明天還用得到】\n\nAurevia AI 工具應用情報庫｜2026-12-19\n截止07:06（台灣時間）。三則近48小時X原頁不可讀；官方已查核，未實測。\n\n① Quick Write：把口述寫進草稿\n開啟Dictate anywhere，Mac按右Command口述，再核對數字。Free等方案有beta，計入用量；音訊仍送往服務。\n\n② Artifacts：讓待審稿有負責人\n用三篇去識別貼文建立狀態、負責人、來源與更新時間。先手動驗證，再接自動化。\n\n③ Glimmer 1.5：先做本機小測試\n核對系統與硬體，再用公開資料測摘要。未保證24GB筆電能順跑；本機模型不等於Agent工具也離線。\n\n先試第一項：口述不含個資的教學靈感，檢查能否少一道整理步驟，再人工審閱。\n\n操作與來源：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-19.md\nGitHub：\nhttps://github.com/meta-models/muse-inference\nX：\nhttps://x.com/claudeai/status/2133624240683589660\nhttps://x.com/ClaudeDevs/status/2133640119160598638\nhttps://x.com/AIatMeta/status/2134035004175028414\n\nAurevia 奧瑞維亞AI價值商學院\n#AI工具應用 #美業教學 #知識管理",
-  "note": "當日GitHub與publication無既有紀錄，Metricool待發布清單及feed查詢為空；僅提交一次，狀態未知不重建。"
+  "note": "當日GitHub與publication無既有紀錄，Metricool待發布清單及feed查詢為空；僅提交一次，狀態未知不重建。",
+  "requested_publication_at": "2026-12-19T07:10:51+08:00",
+  "scheduled_at": "2026-12-19T07:10:00+08:00",
+  "providers": [
+    "facebook"
+  ],
+  "text_readback_verified": true
 }
