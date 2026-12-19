@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-20",
+  "timezone": "Asia/Taipei",
+  "search_cutoff": "2026-12-20T07:00:57+08:00",
+  "history": {
+    "indexed_articles_read": 29,
+    "window_days": 30,
+    "limitation": "僅比對索引可取得文章，未宣稱未列入索引的紀錄皆已讀取。",
+    "dedup_keys": [
+      "X URL",
+      "GitHub owner/repo",
+      "tool name"
+    ]
+  },
+  "counts": {
+    "new": 2,
+    "updated": 1
+  },
+  "items": [
+    {
+      "collected_date": "2026-12-20",
+      "verification": "X 原始網址已嘗試開啟但無法讀取；未觀看展示影片、未親自安裝或實測。功能以作者官方 GitHub 文件查核。X 時間依貼文 ID 解碼，未由原頁確認。",
+      "id": "cinetic-studio-v3",
+      "change_type": "新增",
+      "tags": [
+        "影片",
+        "程式動畫",
+        "Agent"
+      ],
+      "title": "課程宣傳動畫保留原始碼，修改日期後重新輸出",
+      "tool": "Cinetic Studio v3",
+      "category": "影片／程式動畫／Agent",
+      "problem": "活動日期、標題變動時，重新產生整支影片不易精準維持版面。",
+      "summary": "作者 README 將 v3 定位為供 Codex、Claude Code 等編碼 Agent 使用的動態設計技能，可依 brief 產生影片與可編修程式碼。這是程式動畫流程，仍需渲染環境與人工檢查。",
+      "steps": [
+        "準備自有素材與 10–15 秒課程預告 brief，寫明三個畫面、繁體中文標題及日期。",
+        "依 README 安裝技能：npx skills add Leonxlnx/cinetic --skill cinetic-studio；準備 Python 3.10+、FFmpeg 與所需依賴，請 Agent 輸出影片和原始碼。",
+        "修改一個標題或日期後重新渲染，先檢查單幀的繁中字型，再核對完整影片及片尾。"
+      ],
+      "audience": "AI 講師、美業課程企劃、有編碼 Agent 操作能力的內容人員。",
+      "example": "把美業 AI 文案課的日期放在可修改欄位，下次開課只改日期並重新渲染；此為建議用途，未實作。",
+      "cost": "技能程式碼免費取得；編碼 Agent 訂閱／API、運算與音樂素材可能另計，免費額度未確認。",
+      "limitations_privacy": "提供雲端 Agent 的 brief 可能離開本機，勿放未公開客戶資料。MIT 不涵蓋所有示範音樂與素材，商用須另核對來源條款。",
+      "x_source": {
+        "author": "Leon Lin",
+        "handle": "@LexnLin",
+        "url": "https://x.com/LexnLin/status/2133244776971698626",
+        "posted_at": "2026-12-17T00:56:03.258+08:00",
+        "date_basis": "X 貼文 ID 解碼；原頁不可讀",
+        "window": "延伸 7 天，非最近 48 小時"
+      },
+      "official_source": "https://github.com/Leonxlnx/cinetic",
+      "github": "https://github.com/Leonxlnx/cinetic",
+      "license": "MIT；已讀取儲存庫 LICENSE，僅代表程式碼授權。",
+      "license_source": "https://github.com/Leonxlnx/cinetic/blob/main/LICENSE"
+    },
+    {
+      "collected_date": "2026-12-20",
+      "verification": "X 原始網址已嘗試開啟但無法讀取；未觀看展示影片、未親自安裝或實測。功能以作者官方 GitHub 文件查核。X 時間依貼文 ID 解碼，未由原頁確認。",
+      "id": "diffusionbear-liteca-v055",
+      "change_type": "新增",
+      "tags": [
+        "圖像",
+        "本機AI",
+        "AppleSilicon"
+      ],
+      "title": "同一張商品情境圖，用快取模式做速度與品質對照",
+      "tool": "DiffusionBear v0.5.5",
+      "category": "圖像／本機 AI",
+      "problem": "Apple Silicon 使用者需要可在本機調整參數、比較生成品質與時間的介面。",
+      "summary": "作者 v0.5.5 公告新增可選 LiteCa 快取模式，包含 Off、Normal、Medium、Fast。快取會改變輸出，不能視為與原模式完全相同；部分低步數或特定模式會自動略過。",
+      "steps": [
+        "先確認 Apple Silicon、macOS 26.2 以上與模型空間；作者建議 16GB 記憶體。從作者 Releases 取得程式，核對來源與校驗資訊。",
+        "下載已核對使用授權的模型，以自有商品描述建立提示詞，固定模型、種子與步數，先用 LiteCa Off 生成。",
+        "在 Parameters → Engine 改用 Normal，比較耗時、瓶身邊緣及文字瑕疵，記錄結果後再決定是否採用。"
+      ],
+      "audience": "使用相容 Mac 的中小企業、設計人員與 AI 教學者。",
+      "example": "以不含品牌或個資的保養品瓶身情境圖做 A/B 比較，不據此宣稱實際商品效果；此為建議用途。",
+      "cost": "作者提供免費程式碼與下載；硬體、儲存、電力另計，模型授權及其他服務免費額度未確認。",
+      "limitations_privacy": "作者描述為本機生成，本次未查驗網路流量。安裝包未經 Apple Developer ID 公證；不提供略過系統保護的指令。程式授權不等於模型可商用，需逐一核對模型條款。",
+      "x_source": {
+        "author": "DiffusionBear",
+        "handle": "@DiffusionBear",
+        "url": "https://x.com/DiffusionBear/status/2134044475517481134",
+        "posted_at": "2026-12-19T05:53:46.249+08:00",
+        "date_basis": "X 貼文 ID 解碼；原頁不可讀",
+        "window": "最近 48 小時"
+      },
+      "official_source": "https://github.com/OuincheWinch/DiffusionBear/releases/tag/v0.5.5",
+      "github": "https://github.com/OuincheWinch/DiffusionBear",
+      "license": "作者 README 標示 MIT；本次未獨立讀取 LICENSE 全文，模型授權另計。"
+    },
+    {
+      "collected_date": "2026-12-20",
+      "verification": "X 原始網址已嘗試開啟但無法讀取；未觀看展示影片、未親自安裝或實測。功能以作者官方 GitHub 文件查核。X 時間依貼文 ID 解碼，未由原頁確認。",
+      "id": "systms-pose-local-voice-lipsync",
+      "change_type": "更新",
+      "update_reason": "近期已有 ComfyUI 類情報，本次新增 SYSTMS 模組化臉部姿態及本機音訊口型工作流；不是重貼既有 Tatami／ComfyAgent。",
+      "tags": [
+        "影片",
+        "口型",
+        "ComfyUI"
+      ],
+      "title": "先校對口型與姿態，再製作教學虛擬角色短片",
+      "tool": "ComfyUI-SYSTMS-Pose",
+      "category": "影片／人像口型／ComfyUI",
+      "problem": "製作教學角色時，需要先控制頭部、表情與嘴型，再交給影片模型生成。",
+      "summary": "SYSTMS 作者 README 提供模組化臉部姿態、CPU ONNX wav2vec2 口型、表情與頭部動作等節點。節點輸出姿態控制資訊，仍需下游影片模型；CPU 口型不代表整支影片不需 GPU。X 分享者與儲存庫維護者身分尚未證實相同。",
+      "steps": [
+        "依 README 在近期 ComfyUI 安裝 SYSTMS-POSE、ComfyUI-Sapiens2 與所需 checkpoint，重新啟動並載入作者範例工作流。",
+        "用自有或取得同意的角色圖與 5–10 秒錄音，選本機 Voice Lipsync 路徑，先產生姿態點與嘴型時間資料。",
+        "檢查姿態點、嘴角和眼部，再交給相容影片模型做短片；若不用 Gemini，保留本機路徑，勿誤接雲端音訊分析。"
+      ],
+      "audience": "熟悉 ComfyUI 的影片製作者與 AI 教師。",
+      "example": "用自創卡通講師配自己的課前提醒錄音，先檢查口型，再製成短片；此為建議用途，未實作。",
+      "cost": "節點程式碼免費；硬體與模型下載另計，可選 Gemini API 的費用／免費額度未確認。",
+      "limitations_privacy": "僅使用有權使用的人像與聲音。可選 Gemini 流程會傳送音訊至 Google；本機口型不保證下游全部離線。Sapiens2 與影片模型需另查授權及硬體需求。",
+      "x_source": {
+        "author": "NO8D（分享者，非已確認的專案維護者）",
+        "handle": "@NO8D_2026",
+        "url": "https://x.com/NO8D_2026/status/2134046959119818810",
+        "posted_at": "2026-12-19T06:03:38.386+08:00",
+        "date_basis": "X 貼文 ID 解碼；原頁不可讀",
+        "window": "最近 48 小時"
+      },
+      "official_source": "https://github.com/systms-ai/ComfyUI-SYSTMS-Pose",
+      "github": "https://github.com/systms-ai/ComfyUI-SYSTMS-Pose",
+      "license": "MIT；已讀取儲存庫 LICENSE，依賴與模型不由此授權涵蓋。",
+      "license_source": "https://github.com/systms-ai/ComfyUI-SYSTMS-Pose/blob/main/LICENSE"
+    }
+  ],
+  "best_pick": {
+    "id": "cinetic-studio-v3",
+    "reason": "課程日期與標題能透過可編修原始碼修訂，適合重複開課的內容工作。此為用途判斷，未實測。"
+  },
+  "facebook_draft": "【Aurevia AI 情報｜讓內容能修改、能比較、能重做】\n2026-12-20｜搜尋截止 07:00（台灣）\n\n① Cinetic v3：課程預告可保留可編修原始碼。先寫三個畫面的 brief，交給編碼 Agent 製作，再改日期重新渲染，檢查繁中字型。\n② DiffusionBear：相容 Mac 可在本機生圖。固定模型、種子與步數，比較 LiteCa Off／Normal 的耗時與瑕疵；快取不保證畫面相同。\n③ SYSTMS-Pose：用自有角色圖和錄音，先校對姿態與嘴型，再接影片模型，適合教學角色短片。\n\n最值得先試 Cinetic：開課日期常變，留下原始碼更方便修訂。本次未安裝實測；X 原文不可讀，功能依作者文件查核。Cinetic 延伸至7天，其餘在48小時內。模型、音樂與人像授權仍需分別確認。\n\n操作與 GitHub 資源：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-20.md\n原始線索：\nhttps://x.com/LexnLin/status/2133244776971698626\nhttps://x.com/DiffusionBear/status/2134044475517481134\nhttps://x.com/NO8D_2026/status/2134046959119818810\n#AI工具 #美業AI #工作流程\nAurevia 奧瑞維亞AI價值商學院"
+}
