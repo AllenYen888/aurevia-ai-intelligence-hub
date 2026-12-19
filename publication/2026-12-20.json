@@ -6,17 +6,19 @@
   "github_readback_verified": true,
   "brand_id": "7530741",
   "facebook_page_id": "105618068881145",
-  "status": "PENDING",
+  "status": "PUBLISHED",
   "metricool_id": 476421743,
   "uuid": "8319321812618922855",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530741&openWithPostUuid=8319321812618922855",
-  "publicUrl": null,
+  "publicUrl": "https://facebook.com/1137413895703248/posts/1179490824828888",
   "text": "【Aurevia AI 情報｜讓內容能修改、能比較、能重做】\n2026-12-20｜搜尋截止 07:00（台灣）\n\n① Cinetic v3：課程預告可保留可編修原始碼。先寫三個畫面的 brief，交給編碼 Agent 製作，再改日期重新渲染，檢查繁中字型。\n② DiffusionBear：相容 Mac 可在本機生圖。固定模型、種子與步數，比較 LiteCa Off／Normal 的耗時與瑕疵；快取不保證畫面相同。\n③ SYSTMS-Pose：用自有角色圖和錄音，先校對姿態與嘴型，再接影片模型，適合教學角色短片。\n\n最值得先試 Cinetic：開課日期常變，留下原始碼更方便修訂。本次未安裝實測；X 原文不可讀，功能依作者文件查核。Cinetic 延伸至7天，其餘在48小時內。模型、音樂與人像授權仍需分別確認。\n\n操作與 GitHub 資源：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-20.md\n原始線索：\nhttps://x.com/LexnLin/status/2133244776971698626\nhttps://x.com/DiffusionBear/status/2134044475517481134\nhttps://x.com/NO8D_2026/status/2134046959119818810\n#AI工具 #美業AI #工作流程\nAurevia 奧瑞維亞AI價值商學院",
   "duplicate_check": "今日文章與發布紀錄不存在；Metricool今日待發布清單為空；今日可取得FBPO02/03/04/06分析列為空。",
-  "note": "Metricool接受且回查PENDING；尚無PUBLISHED與實際FB URL，不宣稱已發布。",
+  "note": "Metricool回查PUBLISHED，provider貼文ID以指定FB專頁105618068881145開頭，取得實際publicUrl。分析報表尚無資料，不以分析延遲重建貼文。",
   "scheduled_at": {
     "dateTime": "2026-12-20T07:06:00",
     "timezone": "Asia/Taipei"
   },
-  "submission_at": "2026-12-19 23:04:12 UTC"
+  "submission_at": "2026-12-19 23:04:12 UTC",
+  "provider_post_id": "105618068881145_1179490824828888",
+  "verified_at": "2026-12-20T07:06:26+08:00"
 }
