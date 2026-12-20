@@ -6,17 +6,19 @@
   "github_readback_verified": true,
   "brand_id": "7530741",
   "facebook_page_id": "105618068881145",
-  "status": "PENDING",
+  "status": "ERROR",
   "metricool_id": 477632743,
   "uuid": "-6945662752000948696",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530741&openWithPostUuid=-6945662752000948696",
   "publicUrl": null,
   "text": "【AI 工具情報｜把資料、印刷與操作流程留得住】\n2026-12-21｜搜尋截止 07:01（台灣）\n\n三種實用做法：\n① Citation Snowball：從一篇論文整理延伸閱讀與程式碼。輸入 DOI，產生閱讀地圖，再抽查三筆原文；引用多不等於結論可信。\n② Illustrator MCP：招生海報先另存副本，檢查缺字、低解析圖片與出血，再依印刷廠規格交件。Adobe 官方 Beta 與 IE3 社群版要分清，不能保證自動轉色正確。\n③ Claude Skills over MCP：支援的服務可連同工具提供操作指引。確認版本，用 /skills 找實際技能，先用無個資的小任務驗收。\n\n先試閱讀地圖：把「收藏一篇」變成「知道下一篇讀什麼」，再判斷能否引用。本次未安裝實測；X 原頁不可讀，功能依作者／官方文件。閱讀地圖採7天延伸，其餘為48小時分享。\n\n完整步驟、授權及 GitHub：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-21.md\nX 線索：\nhttps://x.com/CommunismHaruh1/status/2133925540537254117\nhttps://x.com/rena_oppi/status/2134243104324812946\nhttps://x.com/DennisCode/status/2134371677358420394\n#AI工具 #AI教學 #美業AI\nAurevia 奧瑞維亞AI價值商學院",
   "duplicate_check": "今日GitHub文章、JSON及發布紀錄原先皆NOT_FOUND；Metricool當日待發清單為空；可取得FB動態貼文分析FBPO02/03/04/06列為空，不據此推論所有格式皆無內容。",
-  "note": "Metricool已接受並回查PENDING，文字與GitHub稿相符；尚未確認PUBLISHED與實際FB URL。",
+  "note": "Metricool最終回報ERROR：You have reached your Metricool account limit. 未取得實際FB URL，不宣稱發布成功。不重試建立貼文；GitHub文章與成品保留。",
   "scheduled_at": {
     "dateTime": "2026-12-21T07:04:00",
     "timezone": "Asia/Taipei"
   },
-  "submission_at": "2026-12-20 23:02:14 UTC"
+  "submission_at": "2026-12-20 23:02:14 UTC",
+  "verified_at": "2026-12-21T07:05:23+08:00",
+  "error": "You have reached your Metricool account limit."
 }
