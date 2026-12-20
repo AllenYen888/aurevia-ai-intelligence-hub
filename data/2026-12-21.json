@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-21",
+  "timezone": "Asia/Taipei",
+  "search_cutoff": "2026-12-21T07:01:01+08:00",
+  "history": {
+    "indexed_articles_read": 29,
+    "window_days": 30,
+    "scope": "僅比對索引可取得文章；未列入索引的其他紀錄無法保證涵蓋。",
+    "dedup_keys": [
+      "X URL",
+      "GitHub owner/repo",
+      "工具名稱"
+    ]
+  },
+  "counts": {
+    "new": 2,
+    "updated": 1
+  },
+  "items": [
+    {
+      "collected_date": "2026-12-21",
+      "verification": "已嘗試開啟 X 原始網址，但原頁不可讀；未觀看影片、未安裝、未實測。功能以作者 README／官方文件確認；X 時間依貼文 ID 解碼，未由原頁驗證。操作與案例為本次編輯建議。",
+      "id": "citation-snowball-reading-map",
+      "change_type": "新增",
+      "tags": [
+        "研究",
+        "知識庫",
+        "開源"
+      ],
+      "title": "從一篇論文建立可回查的閱讀地圖",
+      "tool": "Citation Snowball",
+      "category": "研究／文獻整理／Agent Skill",
+      "problem": "準備 AI 教材時，關鍵字搜尋容易漏掉基礎研究、比較對象與後續工作。",
+      "summary": "作者 README 提供從一篇或多篇種子論文擴展文獻的流程，產出 Markdown 閱讀地圖與 BibTeX，並尋找相關程式碼。這是近期分享的既有工具，不稱為今日新發布。",
+      "steps": [
+        "準備一篇已讀且與 AI 課程相關的論文 DOI 或 arXiv 網址，寫明要研究的問題與排除範圍。",
+        "依作者 README 安裝 citation-snowball；確認 Python 3.8+、網路與 Agent 可用，先請 Agent 執行 doctor，再以種子論文建立閱讀地圖。",
+        "開啟輸出的 reading-map.md 與 .bib，人工抽查至少三筆標題、DOI、原文與 GitHub 歸屬，再將合格文獻加入教材來源庫。"
+      ],
+      "audience": "AI 教師、顧問、需要整理研究資料的內容工作者。",
+      "example": "以一篇文字生成圖像的評估論文為起點，整理教學用的基礎研究、比較工具與延伸閱讀；不是健康功效證明。",
+      "cost": "MIT 程式碼免費；Agent 使用費另計。作者建議申請免費 Semantic Scholar API key，實際配額未確認。",
+      "limitations_privacy": "依賴外部學術資料庫，可能漏收文獻與程式碼；引用數或排名不是研究品質保證。查詢詞會送往資料來源，勿輸入客戶私密資料；不要公開 API key。",
+      "x_source": {
+        "author": "HaruhI凉宫（分享者；未確認為維護者）",
+        "handle": "@CommunismHaruh1",
+        "url": "https://x.com/CommunismHaruh1/status/2133925540537254117",
+        "posted_at": "2026-12-18T22:01:09.940+08:00",
+        "date_basis": "貼文 ID 換算台灣時間，原頁未驗證",
+        "window": "7 天延伸，非最近 48 小時"
+      },
+      "official_source": "https://github.com/Andy-LZH/citation-snowball",
+      "github": "https://github.com/Andy-LZH/citation-snowball",
+      "license": "MIT，已讀取作者 LICENSE；論文本身與外部資料仍依各自條款。",
+      "license_source": "https://github.com/Andy-LZH/citation-snowball/blob/main/LICENSE",
+      "additional_sources": [
+        "https://github.com/Andy-LZH/citation-snowball/blob/main/references/methodology.md"
+      ]
+    },
+    {
+      "collected_date": "2026-12-21",
+      "verification": "已嘗試開啟 X 原始網址，但原頁不可讀；未觀看影片、未安裝、未實測。功能以作者 README／官方文件確認；X 時間依貼文 ID 解碼，未由原頁驗證。操作與案例為本次編輯建議。",
+      "id": "illustrator-mcp-print-preflight",
+      "change_type": "新增",
+      "tags": [
+        "設計",
+        "印刷",
+        "MCP"
+      ],
+      "title": "招生海報送印前，先檢查字型、圖片解析度與出血",
+      "tool": "Illustrator MCP／Design Bridge by IE3",
+      "category": "設計／印刷交接／MCP",
+      "problem": "海報在螢幕上正常，送印時仍可能發生缺字、低解析度或色彩模式問題。",
+      "summary": "Adobe 官方 MCP 仍在 Illustrator Beta。另有 IE3 作者維護的 illustrator-mcp-server，支援穩定版 Illustrator 的印刷前檢查、文字轉外框與 PDF 匯出。以下是依文件整理的社群工具替代流程，不宣稱 X 分享者使用這個社群專案，也不保證自動轉色正確。",
+      "steps": [
+        "保留可編修原檔並另存送印副本，取得印刷廠的尺寸、出血、色彩及 PDF 規格；選擇官方 Beta 或社群工具其中一條路徑。",
+        "若採社群工具，依 IE3 README 在相容 Illustrator 與 MCP 客戶端設定連線；請其對副本執行 preflight_check，列出缺字型、低解析圖片、RGB／CMYK 等問題，先不自動修改。",
+        "人工核對繁體中文、有效解析度與印刷廠要求，再處理嵌圖／外框並匯出 PDF；最後用人工預覽與印刷廠檢查完成交接。"
+      ],
+      "audience": "美業招生企劃、品牌設計師、中小企業內容人員。",
+      "example": "A3 美業 AI 課程招生海報，送印前檢查日期、電話、QR Code、出血與字型；不執行付款或下單。",
+      "cost": "IE3 MCP 程式碼免費；Illustrator 與 AI 客戶端可能需付費，當期價格與免費額度未確認。",
+      "limitations_privacy": "社群專案不是 Adobe 官方。README 描述本機執行，不代表連接的雲端 AI 不會取得設計資料；客戶檔案須先確認授權。自動檢查無法保證色彩與印刷品質，最終仍需人工及印刷廠確認。",
+      "x_source": {
+        "author": "なかむられな／Rena Nakamura（設計工作流分享者）",
+        "handle": "@rena_oppi",
+        "url": "https://x.com/rena_oppi/status/2134243104324812946",
+        "posted_at": "2026-12-19T19:03:03.047+08:00",
+        "date_basis": "貼文 ID 換算台灣時間，原頁未驗證",
+        "window": "最近 48 小時"
+      },
+      "official_source": "https://helpx.adobe.com/illustrator/desktop/connect-with-other-apps-and-tools/about-using-ai-tools-with-illustrator.html",
+      "github": "https://github.com/ie3jp/illustrator-mcp-server",
+      "github_relationship": "已核對為 IE3 工具作者的儲存庫；非 Adobe 官方，亦未確認屬於 X 分享者。",
+      "license": "IE3 程式碼 MIT，已讀取 LICENSE；不包含 Illustrator、字型、圖片授權。",
+      "license_source": "https://github.com/ie3jp/illustrator-mcp-server/blob/main/LICENSE",
+      "additional_sources": [
+        "https://github.com/ie3jp/illustrator-mcp-server"
+      ]
+    },
+    {
+      "collected_date": "2026-12-21",
+      "verification": "已嘗試開啟 X 原始網址，但原頁不可讀；未觀看影片、未安裝、未實測。功能以作者 README／官方文件確認；X 時間依貼文 ID 解碼，未由原頁驗證。操作與案例為本次編輯建議。",
+      "id": "claude-skills-over-mcp-ga",
+      "change_type": "更新",
+      "update_reason": "Claude 家族新應用：12/18 Skills over MCP 正式推出，異於既有 Quick Write、Living Artifacts 等應用；未重用舊貼文。",
+      "tags": [
+        "Agent",
+        "自動化",
+        "MCP"
+      ],
+      "title": "MCP 不只提供按鈕，也能提供操作流程",
+      "tool": "Claude Code／Skills over MCP",
+      "category": "Agent／自動化／工作流程",
+      "problem": "AI 雖連上工具，仍可能不清楚服務的操作順序與必要檢查。",
+      "summary": "Anthropic 12/18 公告 Skills over MCP 正式推出：支援此功能的伺服器可連同工具提供技能指引。不是每個 MCP 都已提供技能；需符合客戶端版本及帳號管理設定。",
+      "steps": [
+        "依官方文件確認版本與方案；Claude Code MCP 技能需 v2.1.331+，claude.ai 連接器技能需 v2.1.347+，Desktop 請確認 Code 分頁版本。",
+        "連接一個可信且明確提供技能的 MCP，使用 /skills 或輸入 / 查找實際提供的 server:skill；若不存在，不把一般工具當成技能。",
+        "用不含客戶資料的小任務驗收：要求列出流程、使用工具與完成條件；確認結果後才擴大用途，技能更新時重新檢查。"
+      ],
+      "audience": "已使用 Claude Code 與 MCP 的 AI 教師、顧問及小型團隊。",
+      "example": "讓教學用文件服務提供整理與匯出規則，測試是否先檢查來源再產生文件；此為流程設計建議，並非特定服務已支援的承諾。",
+      "cost": "官方公告 Pro、Max、Ultra 預設啟用；Team、Enterprise 依組織設定。訂閱金額、免費額度與第三方 MCP 費用未確認。",
+      "limitations_privacy": "伺服器可更新技能且技能可能指示執行程式，只連接可信服務。資料傳送範圍依實際 MCP 與 AI 客戶端；不要用真實客戶資料作第一輪測試。不是所有平台與帳號都支援。",
+      "x_source": {
+        "author": "Den（分享者，非官方發布帳號）",
+        "handle": "@DennisCode",
+        "url": "https://x.com/DennisCode/status/2134371677358420394",
+        "posted_at": "2026-12-20T03:33:57.247+08:00",
+        "date_basis": "貼文 ID 換算台灣時間，原頁未驗證",
+        "window": "最近 48 小時"
+      },
+      "official_source": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
+      "github": "無（未確認此功能專屬官方儲存庫）",
+      "license": "未確認此服務功能的獨立開源授權，不宣稱服務開源。",
+      "additional_sources": [
+        "https://code.claude.com/docs/en/mcp#use-skills-from-mcp-servers"
+      ]
+    }
+  ],
+  "best_pick": {
+    "id": "citation-snowball-reading-map",
+    "reason": "可把備課收藏轉為可回查的延伸閱讀；仍需人工閱讀原文與查核，不是自動證明研究結論。"
+  },
+  "facebook_draft": "【AI 工具情報｜把資料、印刷與操作流程留得住】\n2026-12-21｜搜尋截止 07:01（台灣）\n\n三種實用做法：\n① Citation Snowball：從一篇論文整理延伸閱讀與程式碼。輸入 DOI，產生閱讀地圖，再抽查三筆原文；引用多不等於結論可信。\n② Illustrator MCP：招生海報先另存副本，檢查缺字、低解析圖片與出血，再依印刷廠規格交件。Adobe 官方 Beta 與 IE3 社群版要分清，不能保證自動轉色正確。\n③ Claude Skills over MCP：支援的服務可連同工具提供操作指引。確認版本，用 /skills 找實際技能，先用無個資的小任務驗收。\n\n先試閱讀地圖：把「收藏一篇」變成「知道下一篇讀什麼」，再判斷能否引用。本次未安裝實測；X 原頁不可讀，功能依作者／官方文件。閱讀地圖採7天延伸，其餘為48小時分享。\n\n完整步驟、授權及 GitHub：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-21.md\nX 線索：\nhttps://x.com/CommunismHaruh1/status/2133925540537254117\nhttps://x.com/rena_oppi/status/2134243104324812946\nhttps://x.com/DennisCode/status/2134371677358420394\n#AI工具 #AI教學 #美業AI\nAurevia 奧瑞維亞AI價值商學院"
+}
