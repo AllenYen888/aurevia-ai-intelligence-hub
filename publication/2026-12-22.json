@@ -6,17 +6,19 @@
   "github_readback_verified": true,
   "brand_id": "7530741",
   "facebook_page_id": "105618068881145",
-  "status": "PENDING",
+  "status": "PUBLISHING",
   "metricool_id": 479480342,
   "uuid": "-6895790359165777372",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530741&openWithPostUuid=-6895790359165777372",
   "publicUrl": null,
   "text": "【AI工具情報｜改稿說清楚，成果才好驗收】\n2026-12-22｜搜尋截止 06:59（台灣）\n\n① DirectorPad：截圖畫箭頭、寫「標題放大20%」，交給Agent修改並比對前後版本。它負責交接指示，不會自己生圖；共享時整張圖片都可能被對方讀取。\n\n② Python＋Gemini Agent教材：用四個小工具看懂「模型選工具→程式執行→回傳結果」。先做只讀練習、檢查紀錄，再在副本練習寫入。這是2025年教材的近期分享，舊模型已停用，別整份照抄。\n\n③ Claude 3D Builds：提供用途、毫米尺寸與製作方式，把櫃檯名稱牌底座做成可修改原型；量尺寸、匯出檔案後，仍要小樣驗證，模擬不等於安全認證。\n\n先試DirectorPad：一次改一處，再核對日期與QR Code是否保留。本次未安裝實測；三則X原頁不可讀，功能依作者／官方文件查核，皆為48小時內分享。\n\n步驟、限制與GitHub資源：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-22.md\n原始線索：\nhttps://x.com/fladdict/status/2134889035248308542\nhttps://x.com/freeCodeCamp/status/2134876941366792685\nhttps://x.com/mikeyk/status/2135098026037571710\n#AI工具 #品牌改稿 #AI教學\nAurevia 奧瑞維亞AI價值商學院",
   "duplicate_check": "今日文章、JSON、發布紀錄原先NOT_FOUND；Metricool今日待發清單為空；可取得FB動態貼文分析列為空，不推論所有格式皆無內容。",
-  "note": "Metricool接受且回查PENDING，內容相符；未取得PUBLISHED及實際FB URL，不宣稱成功。",
+  "note": "回查仍為PUBLISHING，尚無最終發布結果與實際FB URL；不宣稱成功、不重複建立貼文。昨日額度錯誤不當成今日結果。",
   "scheduled_at": {
     "dateTime": "2026-12-22T07:04:00",
     "timezone": "Asia/Taipei"
   },
-  "submission_at": "2026-12-21 23:02:01 UTC"
+  "submission_at": "2026-12-21 23:02:01 UTC",
+  "verified_at": "2026-12-22T07:05:57+08:00",
+  "error": null
 }
