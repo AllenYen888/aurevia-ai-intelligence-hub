@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-22",
+  "timezone": "Asia/Taipei",
+  "search_cutoff": "2026-12-22T06:59:50+08:00",
+  "history": {
+    "indexed_articles_read": 29,
+    "window_days": 30,
+    "scope": "僅比對索引可取得文章，未列入索引紀錄無法保證涵蓋。",
+    "dedup_keys": [
+      "原始X URL",
+      "GitHub owner/repo",
+      "工具名稱"
+    ]
+  },
+  "counts": {
+    "new": 1,
+    "updated": 2
+  },
+  "items": [
+    {
+      "collected_date": "2026-12-22",
+      "verification": "已嘗試開啟X原始網址，但原頁不可讀；未觀看展示影片、未安裝或實測。功能依官方／作者文件確認；X時間由貼文ID換算，未由原頁驗證。步驟與案例為編輯建議。",
+      "id": "directorpad-visual-feedback",
+      "change_type": "新增",
+      "tags": [
+        "圖像",
+        "改稿",
+        "MCP",
+        "Mac"
+      ],
+      "title": "把海報修改要求直接畫在截圖上",
+      "tool": "DirectorPad v0.1.2",
+      "category": "圖像／視覺改稿／MCP",
+      "problem": "只用文字說明「右邊那個標題」容易讓AI改錯位置。",
+      "summary": "作者README提供Mac註記介面，可在圖片畫箭頭與文字，透過MCP把圖片和座標交給Agent，再收回修正版比較。它是改稿交接工具，不是獨立生圖模型。",
+      "steps": [
+        "確認macOS 14+、Python 3及Xcode或Command Line Tools；依作者README從原始碼建立DirectorPad，先用內建範例確認操作。",
+        "匯入不含客戶資料的海報截圖，圈出一處並寫明「此標題放大20%，其他文字保留」，再明確分享該次要求。",
+        "交給有能力修改原檔的Agent處理；收回新截圖後，切換共享時與回覆版本，核對日期、文字與版面是否只改指定處。"
+      ],
+      "audience": "美業企劃、品牌設計師、AI教學講師及相容Mac使用者。",
+      "example": "招生海報的課程標題放大，日期與報名QR Code保留；用改前／改後截圖驗收。",
+      "cost": "MIT程式碼免費；編譯工具、電腦與外部AI服務成本另計，AI免費額度未確認。",
+      "limitations_privacy": "作者說明整張圖片（含框外）會交給共享對象；撤回共享不會刪除對方已取得資料。不要把學員名單、私訊或帳號資訊一起截入；新專案相容性未親測。",
+      "x_source": {
+        "author": "深津貴之／Takayuki Fukatsu",
+        "handle": "@fladdict",
+        "url": "https://x.com/fladdict/status/2134889035248308542",
+        "posted_at": "2026-12-21T13:49:44.980+08:00",
+        "date_basis": "貼文ID換算Asia/Taipei，原頁不可讀",
+        "window": "最近48小時"
+      },
+      "official_source": "https://github.com/fladdict/directorpad",
+      "github": "https://github.com/fladdict/directorpad",
+      "license": "MIT；已讀取作者LICENSE，程式與內附範例依README授權，外部素材另查。",
+      "license_source": "https://github.com/fladdict/directorpad/blob/main/LICENSE"
+    },
+    {
+      "collected_date": "2026-12-22",
+      "verification": "已嘗試開啟X原始網址，但原頁不可讀；未觀看展示影片、未安裝或實測。功能依官方／作者文件確認；X時間由貼文ID換算，未由原頁驗證。步驟與案例為編輯建議。",
+      "id": "gemini-python-agent-handbook",
+      "change_type": "更新",
+      "update_reason": "Gemini家族新教學應用：拆解工具呼叫迴圈，異於既有CLI、生圖及語音應用。教材為2025舊文的近期分享，不稱為新發布。",
+      "tags": [
+        "Agent",
+        "Python",
+        "AI教學"
+      ],
+      "title": "用小型Python專案看懂Agent如何選工具、執行與停止",
+      "tool": "freeCodeCamp Python＋Gemini Agent教學",
+      "category": "Agent／Python／教學",
+      "problem": "只會啟動Agent，卻難以判斷模型建議、真正執行工具與停止條件的差別。",
+      "summary": "Lane Wagner在freeCodeCamp的免費教材，示範以列檔、讀檔、寫檔、執行Python四種工具組成Agent迴圈。教材2025/10/02發布，舊模型與SDK需先更新驗證，不是可直接投入營運的現成系統。",
+      "steps": [
+        "建立獨立練習資料夾，先讀教材的Function Declaration與Building the Agent Loop，畫出「模型選工具→程式執行→回傳結果」流程。",
+        "依當前Google文件確認可用模型與SDK；教材gemini-2.0-flash-001已列於停用表，不照抄舊端點。只在本機.env存金鑰並排除Git。",
+        "先做只讀練習，要求說明範例計算器如何輸出；檢視工具紀錄，保留最多20輪停止上限。確認後才在拋棄式副本練習寫入與執行。"
+      ],
+      "audience": "已有Python基礎、想理解Agent機制的AI教師與技術顧問。",
+      "example": "課堂用一個小計算器專案，讓學員分辨模型提出的函式呼叫與程式實際執行結果。",
+      "cost": "文字教材免費；Gemini API可用額度與價格依所選模型及帳號，未確認。測試也消耗API用量。",
+      "limitations_privacy": "這是學習用Agent，工作目錄限制不等於完整安全沙箱。勿接真實客戶檔案、勿給整台電腦讀寫權限；本次未驗證舊版程式換模型後可直接執行。",
+      "x_source": {
+        "author": "freeCodeCamp.org（分享者）；教材作者Lane Wagner",
+        "handle": "@freeCodeCamp",
+        "url": "https://x.com/freeCodeCamp/status/2134876941366792685",
+        "posted_at": "2026-12-21T13:01:41.574+08:00",
+        "date_basis": "貼文ID換算Asia/Taipei，原頁不可讀",
+        "window": "最近48小時分享，教材本身為舊文"
+      },
+      "official_source": "https://www.freecodecamp.org/news/build-an-ai-coding-agent-with-python-and-gemini/",
+      "github": "無（未確認本篇專屬的作者儲存庫）",
+      "license": null,
+      "license_note": "教材可免費閱讀，未核實本文及範例的獨立重製授權，不據此宣稱開源。",
+      "additional_sources": [
+        "https://aistudio.google.com/docs/deprecations"
+      ]
+    },
+    {
+      "collected_date": "2026-12-22",
+      "verification": "已嘗試開啟X原始網址，但原頁不可讀；未觀看展示影片、未安裝或實測。功能依官方／作者文件確認；X時間由貼文ID換算，未由原頁驗證。步驟與案例為編輯建議。",
+      "id": "claude-3d-builds-beta",
+      "change_type": "更新",
+      "update_reason": "Claude家族新功能：12/21推出3D Builds beta，異於已收錄Skills over MCP與文字／文件應用。",
+      "tags": [
+        "3D",
+        "原型",
+        "品牌展示"
+      ],
+      "title": "把櫃檯小道具的尺寸想法做成3D原型",
+      "tool": "Claude 3D Builds beta",
+      "category": "3D／設計原型／品牌展示",
+      "problem": "企劃有展示小物的構想，但交接時缺乏清楚尺寸與可修改模型。",
+      "summary": "Anthropic官方公告可用文字、草圖或CAD資料建立並修改3D模型，並匯出製作檔。官方列為beta，模擬只供估算，不是製造或結構安全認證。",
+      "steps": [
+        "確認Pro、Max或Ultra方案，於Settings > Capabilities啟用Create and edit files，再要求使用3D Builds製作非承重展示小物。",
+        "提供用途、毫米尺寸與製作方式；用Measure核對尺寸，再逐項修改，保留可回復版本。",
+        "依用途匯出STL、3MF或STEP；先請製作者檢查尺寸與切片設定，用小樣驗證，再考慮正式製作。"
+      ],
+      "audience": "品牌企劃、門店展示人員、AI教師及有3D製作協作者的小企業。",
+      "example": "設計一個桌面活動名稱牌底座原型，先核對卡片寬度與插槽尺寸；不作承重、醫療或接觸食品用途。",
+      "cost": "官方列於Pro、Max、Ultra beta；消耗方案用量且通常高於一般對話。當期訂閱價格、免費額度及列印費未確認。",
+      "limitations_privacy": "需要雲端程式執行，勿上傳未授權客戶CAD。官方提醒STEP可能保留已刪除零件的少量資料；對外分享機密設計須留意。模型與模擬結果需實物驗證。",
+      "x_source": {
+        "author": "Mike Krieger",
+        "handle": "@mikeyk",
+        "url": "https://x.com/mikeyk/status/2135098026037571710",
+        "posted_at": "2026-12-22T03:40:12.267+08:00",
+        "date_basis": "貼文ID換算Asia/Taipei，原頁不可讀",
+        "window": "最近48小時"
+      },
+      "official_source": "https://claude.com/resources/articles/claude-3d-builds",
+      "github": "無（未確認此功能專屬官方儲存庫）",
+      "license": null,
+      "license_note": "未核實獨立開源授權，不宣稱服務開源。",
+      "additional_sources": [
+        "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds"
+      ]
+    }
+  ],
+  "best_pick": {
+    "id": "directorpad-visual-feedback",
+    "reason": "適合品牌海報的單點修改與前後比對，可用文字、日期及QR Code是否保留作驗收；屬用途判斷，未實測。"
+  },
+  "facebook_draft": "【AI工具情報｜改稿說清楚，成果才好驗收】\n2026-12-22｜搜尋截止 06:59（台灣）\n\n① DirectorPad：截圖畫箭頭、寫「標題放大20%」，交給Agent修改並比對前後版本。它負責交接指示，不會自己生圖；共享時整張圖片都可能被對方讀取。\n\n② Python＋Gemini Agent教材：用四個小工具看懂「模型選工具→程式執行→回傳結果」。先做只讀練習、檢查紀錄，再在副本練習寫入。這是2025年教材的近期分享，舊模型已停用，別整份照抄。\n\n③ Claude 3D Builds：提供用途、毫米尺寸與製作方式，把櫃檯名稱牌底座做成可修改原型；量尺寸、匯出檔案後，仍要小樣驗證，模擬不等於安全認證。\n\n先試DirectorPad：一次改一處，再核對日期與QR Code是否保留。本次未安裝實測；三則X原頁不可讀，功能依作者／官方文件查核，皆為48小時內分享。\n\n步驟、限制與GitHub資源：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-22.md\n原始線索：\nhttps://x.com/fladdict/status/2134889035248308542\nhttps://x.com/freeCodeCamp/status/2134876941366792685\nhttps://x.com/mikeyk/status/2135098026037571710\n#AI工具 #品牌改稿 #AI教學\nAurevia 奧瑞維亞AI價值商學院"
+}
