@@ -6,16 +6,18 @@
   "github_readback_verified": true,
   "brand_id": "7530741",
   "facebook_page_id": "105618068881145",
-  "status": "PENDING",
+  "status": "ERROR",
   "metricool_id": 481429817,
   "uuid": "3032623061249770305",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530741&openWithPostUuid=3032623061249770305",
   "publicUrl": null,
   "text": "【AI工具情報｜先做一個小樣，再決定要不要導入】\n2026-12-23｜搜尋截止07:05（台灣）\n\n① mischief 2：先用自有產品圖做5秒直式鏡頭預覽。選768p、9:16，提交後保存任務ID，等待完成再下載；人工核對瓶身標籤、反光與變形。標價每秒US$0.02，5秒約US$0.10（估算）；免費額度與商用條款未確認。\n\n② Iris-360 Dev：把虛構教室的前後左右與燈光寫清楚，生成全景概念圖，再檢查接縫與家具。需GPU支援；接案生成須書面許可，勿當真實導覽。\n\n③ Hermes Office：已用Hermes的人，可用辦公室看板看任務與待答問題；選角色、送任務、回原聊天驗收。它整理狀態，不替人批准權限。本項為12/20分享，延伸7天收錄。\n\n先評估mischief 2：5秒鏡頭易訂驗收標準，確認條款再試做。三則X原頁不可讀，功能依作者／官方文件查核；本次皆未安裝或生成實測。\n\n完整步驟與GitHub資源：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-23.md\n原始線索：\nhttps://x.com/speridlabs/status/2135074494515401083\nhttps://x.com/AlexKsendzovsky/status/2135015349015990499\nhttps://x.com/adolandev/status/2134676017252020587\n#AI工具 #美業內容 #AI教學\nAurevia 奧瑞維亞AI價值商學院",
   "duplicate_check": "今日文章、JSON、發布紀錄起初NOT_FOUND；兩次Metricool待發清單為空；FB動態貼文分析列為空，不推論其他格式皆無內容。",
-  "note": "已補正昨日同一貼文最終為帳號額度ERROR；今日另核對發布結果，不把建立排程當作發布成功。",
+  "note": "同一Metricool id回查最終為帳號額度ERROR。FB未發布；GitHub文章保留，未重建貼文或變更持續排程。",
   "scheduled_at": {
     "dateTime": "2026-12-23T07:09:00",
     "timezone": "Asia/Taipei"
-  }
+  },
+  "error": "You have reached your Metricool account limit.",
+  "verified_at": "2026-12-23T07:10:31+08:00"
 }
