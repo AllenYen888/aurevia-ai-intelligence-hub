@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-24",
+  "timezone": "Asia/Taipei",
+  "article_path": "daily/2026/12/2026-12-24.md",
+  "article_url": "https://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-24.md",
+  "github_readback_verified": true,
+  "brand_id": "7530741",
+  "facebook_page_id": "105618068881145",
+  "status": "PREPARED",
+  "metricool_id": null,
+  "uuid": null,
+  "plannerUrl": null,
+  "publicUrl": null,
+  "text": "【AI工具情報｜成果能打開、能修改，才算交付】\n2026-12-24｜搜尋截止06:59（台灣）\n\n① Bob：把展示底座做成PNG預覽與GLB模型，保留腳本再改一次尺寸。Mac相容性需確認；檢查不等於製造認證。\n\n② Transitions.dev：報名頁按鈕「送出中、成功、失敗」應清楚可辨。先用transitions ds audit列問題，只改一個元件，再檢查手機、鍵盤與減少動態效果。技能與轉場採自訂條款，不把整庫說成MIT。\n\n③ Claude Code Stop hook：請工程協作者接上快速測試，失敗就回報並繼續處理；設定時間及重試上限，在副本故意做出已知失敗，確認鉤子真的有效。\n\n有招生網站的團隊，先試第二項：只改一個報名按鈕，用「等待是否看得懂、失敗是否有文字」驗收。\n\n三則分享為12/19–12/20，延伸七天收錄；X原頁不可讀，功能依作者／官方文件查核，皆未實測。\n\n完整步驟與GitHub資源：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-24.md\n原始線索：\nhttps://x.com/bndrw88/status/2134160684900602063\nhttps://x.com/Jakubantalik/status/2134676447864459376\nhttps://x.com/addyosmani/status/2134453729986560380\n#AI工具 #美業AI #網站驗收\nAurevia 奧瑞維亞AI價值商學院",
+  "duplicate_check": "今日GitHub三檔原先NOT_FOUND；Metricool今日待發清單為空；可取得Facebook動態貼文分析列為空，不推論其他格式皆無內容。",
+  "note": "品牌名稱、專頁ID與時區已當次核對；只提交Facebook，不把PENDING當PUBLISHED。"
+}
