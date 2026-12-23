@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-24",
+  "timezone": "Asia/Taipei",
+  "search_cutoff": "2026-12-24T06:59:24.000+08:00",
+  "history": {
+    "available": true,
+    "articles_read": 29,
+    "scope": "索引可取得2026-11-25至2026-12-23文章；未列索引紀錄未保證涵蓋",
+    "dedup_keys": [
+      "X URL",
+      "GitHub owner/repo",
+      "工具名稱"
+    ],
+    "result": "三個原始X URL與兩個專案均未見重複；Claude家族以新驗收應用更新"
+  },
+  "counts": {
+    "new": 2,
+    "updated": 1
+  },
+  "items": [
+    {
+      "id": "bob-agent-3d-delivery",
+      "change": "新增",
+      "title": "3D展示道具保留可修改模型與檢查結果",
+      "tool": "Bob",
+      "category": "3D／Agent／品牌展示",
+      "tags": [
+        "3D",
+        "開源",
+        "模型交付"
+      ],
+      "problem": "只有渲染圖片，後續不易改尺寸、材質或交接模型。",
+      "summary": "作者README確認Agent可撰寫Bob腳本、讀取幾何檢查、渲染並匯出GLB、STL等檔案。這是模型與渲染工具，不以作者效能比較當成本次實測。",
+      "steps": [
+        "由作者儲存庫核對安裝器與相容性，在測試資料夾設定Bob並執行 bob spec；Mac需注意Docker／QEMU，原生Metal仍屬實驗。",
+        "請Agent先做一個虛構展示底座，指定尺寸、材質、PNG預覽與GLB交付，保存腳本及檢查輸出。",
+        "用Blender等軟體開啟GLB，核對尺寸、孔洞與分件，再修改一次尺寸重新匯出；要列印仍由製作者驗證。"
+      ],
+      "audience": "有工程或3D協作者的美業企劃、AI講師。",
+      "example": "製作保養品展示底座概念，先交PNG與可修改GLB，不直接宣稱能安全製造。",
+      "cost": "MIT程式可免費取得；電腦、Docker與外部Agent模型費用另計，模型免費額度未確認。",
+      "limits_privacy": "Apple Silicon的Docker預設Rosetta路徑有作者已知問題；依README採QEMU或審慎評估實驗Metal版。只提供虛構尺寸或已授權設計，Agent服務仍可能把提示送到雲端。",
+      "x": {
+        "author": "Andrew",
+        "handle": "@bndrw88",
+        "url": "https://x.com/bndrw88/status/2134160684900602063",
+        "posted_at": "2026-12-19T13:35:32.725+08:00"
+      },
+      "official": [
+        "https://github.com/Bndrwe/bob",
+        "https://github.com/Bndrwe/bob/blob/main/LICENSE"
+      ],
+      "github": "https://github.com/Bndrwe/bob",
+      "license": "MIT，已讀作者LICENSE；素材及外部AI服務條款另計。",
+      "date": "2026-12-24",
+      "collected_at": "2026-12-24T06:59:24.000+08:00",
+      "window": "近48小時候選不足，延伸7天收錄",
+      "verification": "X原始網址已嘗試開啟但不可讀；未將搜尋摘要當原文。功能依作者／官方文件已讀內容佐證；發文時間依X貼文ID換算，非原頁顯示時間核實。未安裝、未操作實測；步驟及美業案例為本次建議。"
+    },
+    {
+      "id": "transitions-ds-motion-audit",
+      "change": "新增",
+      "title": "先檢查報名頁狀態，再統一網站動效",
+      "tool": "Transitions.dev Design system motion skill",
+      "category": "網站／設計系統／Agent技能",
+      "tags": [
+        "網站",
+        "動效",
+        "可及性"
+      ],
+      "problem": "AI做出的按鈕、表單與提示框動效不一致，容易掩蓋真正的狀態變化。",
+      "summary": "作者文件提供41種元件配方、motion tokens及狀態矩陣；可先audit只讀檢查，再挑單一元件套用。部分Pro配方只提供描述，實作需相應付費技能，不等於全套免費。",
+      "steps": [
+        "在測試分支閱讀作者技能後，依官方命令 npx skills add Jakubantalik/transitions.dev -s transitions-ds 安裝。",
+        "對Agent輸入 transitions ds audit，先取得只讀報告；或用 transitions ds scan 看提案後挑一項。這些是對Agent的技能指令，不是保證存在的獨立shell命令。",
+        "先處理表單錯誤或送出中狀態，在變更差異中核對，再測鍵盤操作、reduced-motion與手機；確認狀態清楚後才擴大。"
+      ],
+      "audience": "有網站原始碼及開發協作者的小企業、課程招生頁維護者。",
+      "example": "報名按鈕送出時顯示loading，失敗後清楚呈現錯誤；不靠晃動動畫取代錯誤文字。",
+      "cost": "公開庫免費技能可用；部分Pro程式及付費Agent功能另計，當期方案價格及AI免費額度未確認。",
+      "limits_privacy": "技能可能修改網站原始碼；先用測試分支並檢查差異。減少動態效果時仍須能辨識狀態；勿把學員資料或秘密金鑰一起提供給雲端Agent。",
+      "x": {
+        "author": "Jakub Antalik",
+        "handle": "@Jakubantalik",
+        "url": "https://x.com/Jakubantalik/status/2134676447864459376",
+        "posted_at": "2026-12-20T23:45:00.198+08:00"
+      },
+      "official": [
+        "https://transitions.dev/skill-detail.html?skill=design-system",
+        "https://github.com/Jakubantalik/transitions.dev/blob/main/LICENSE"
+      ],
+      "github": "https://github.com/Jakubantalik/transitions.dev",
+      "license": "Transitions.dev自訂條款：技能／轉場可用於個人及商業專案，但不得把函式庫本身重包成競爭素材庫；模板／UI kit另有方案條件。CLI等tooling為MIT。不可把整庫統稱MIT或OSI開源。",
+      "date": "2026-12-24",
+      "collected_at": "2026-12-24T06:59:24.000+08:00",
+      "window": "近48小時候選不足，延伸7天收錄",
+      "verification": "X原始網址已嘗試開啟但不可讀；未將搜尋摘要當原文。功能依作者／官方文件已讀內容佐證；發文時間依X貼文ID換算，非原頁顯示時間核實。未安裝、未操作實測；步驟及美業案例為本次建議。"
+    },
+    {
+      "id": "claude-stop-hook-test-gate",
+      "change": "更新：Claude家族新驗收應用，異於既有/ship與Skills over MCP",
+      "title": "讓Agent說完成前，先回傳快速測試結果",
+      "tool": "Claude Code Stop hook",
+      "category": "Agent／程式驗收／自動化",
+      "tags": [
+        "Claude",
+        "Hook",
+        "測試驗收",
+        "更新"
+      ],
+      "problem": "Agent口頭說完成，卻沒有執行能驗證結果的檢查。",
+      "summary": "官方Hooks文件確認Stop鉤子可阻止結束並要求繼續處理。Addy分享的測試門檻線索以官方文件核對；不是新推出功能，也不把鉤子當成保證程式正確的證明。",
+      "steps": [
+        "在可拋棄的專案副本選一個既有快速測試與必要型別／lint命令，先確認各自能正常執行。",
+        "請工程協作者在 .claude/settings.json 設定Stop command hook：檢查失敗時把原因寫stderr並回傳2，或使用官方JSON block格式；由腳本設單次低於一分鐘及最多三輪的上限。",
+        "故意在副本造成已知失敗，確認鉤子阻止結束並回報原因，再還原測試重跑；達重試上限仍失敗就明列未完成並交人處理。"
+      ],
+      "audience": "已有Claude Code及測試專案的AI講師、企業開發協作者。",
+      "example": "課程報名頁改版後，在Agent結束前先檢查表單驗證；保留失敗及通過紀錄。",
+      "cost": "使用既有Claude Code方案或API用量；重試另消耗用量，當期價格及免費額度未確認。",
+      "limits_privacy": "Hook會執行本機命令；只掛可信任腳本且不輸出金鑰。一般測試exit 1不等於Stop的阻擋回應；需防止循環，官方stop_hook_active與內建上限不能取代自訂每任務預算。",
+      "x": {
+        "author": "Addy Osmani",
+        "handle": "@addyosmani",
+        "url": "https://x.com/addyosmani/status/2134453729986560380",
+        "posted_at": "2026-12-20T09:00:00.118+08:00"
+      },
+      "official": [
+        "https://code.claude.com/docs/en/hooks"
+      ],
+      "github": "無（未確認這則技巧專屬的作者／官方儲存庫）",
+      "license": null,
+      "date": "2026-12-24",
+      "collected_at": "2026-12-24T06:59:24.000+08:00",
+      "window": "近48小時候選不足，延伸7天收錄",
+      "verification": "X原始網址已嘗試開啟但不可讀；未將搜尋摘要當原文。功能依作者／官方文件已讀內容佐證；發文時間依X貼文ID換算，非原頁顯示時間核實。未安裝、未操作實測；步驟及美業案例為本次建議。"
+    }
+  ],
+  "best": {
+    "id": "transitions-ds-motion-audit",
+    "reason": "已有報名網站者可先做只讀audit，再以單一按鈕的等待與錯誤狀態驗收，範圍小且可回復；未實測。"
+  },
+  "facebook_text": "【AI工具情報｜成果能打開、能修改，才算交付】\n2026-12-24｜搜尋截止06:59（台灣）\n\n① Bob：把展示底座做成PNG預覽與GLB模型，保留腳本再改一次尺寸。Mac相容性需確認；檢查不等於製造認證。\n\n② Transitions.dev：報名頁按鈕「送出中、成功、失敗」應清楚可辨。先用transitions ds audit列問題，只改一個元件，再檢查手機、鍵盤與減少動態效果。技能與轉場採自訂條款，不把整庫說成MIT。\n\n③ Claude Code Stop hook：請工程協作者接上快速測試，失敗就回報並繼續處理；設定時間及重試上限，在副本故意做出已知失敗，確認鉤子真的有效。\n\n有招生網站的團隊，先試第二項：只改一個報名按鈕，用「等待是否看得懂、失敗是否有文字」驗收。\n\n三則分享為12/19–12/20，延伸七天收錄；X原頁不可讀，功能依作者／官方文件查核，皆未實測。\n\n完整步驟與GitHub資源：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-24.md\n原始線索：\nhttps://x.com/bndrw88/status/2134160684900602063\nhttps://x.com/Jakubantalik/status/2134676447864459376\nhttps://x.com/addyosmani/status/2134453729986560380\n#AI工具 #美業AI #網站驗收\nAurevia 奧瑞維亞AI價值商學院"
+}
