@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-25",
+  "timezone": "Asia/Taipei",
+  "article_path": "daily/2026/12/2026-12-25.md",
+  "article_url": "https://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-25.md",
+  "github_readback_verified": true,
+  "brand_id": "7530741",
+  "facebook_page_id": "105618068881145",
+  "status": "PREPARED_CONNECTION_CHECK_REQUIRED",
+  "metricool_id": null,
+  "uuid": null,
+  "plannerUrl": null,
+  "publicUrl": null,
+  "text": "【AI工具情報｜改哪裡、改了什麼，都要看得見】\n2026-12-25｜搜尋截止09:06（台灣）\n\n① Antigravity：在內建瀏覽器指定元素，用Add to Chat交代修改；文字可用Comment或Quote。先只改一個報名按鈕，再核對網址、日期、價格與其他段落。功能12/17已推出。\n\n② Tern：把Agent操作、Markdown文稿與修改差異放在同一工作區。用虛構課程稿只改一段，核對實際差異；AI費用另計。\n\n③ NVIDIA NOCA：研究工具，可在隔離桌面執行任務並留紀錄。先做「描述畫面」的觀察練習，再看回答與紀錄；不要一開始就接正式信箱或粉專。\n\n已有Antigravity的團隊可先試第一項：明確指定元素、要求與驗收。三項均未實測，勿輸入客戶個資。\n\n本次X分享為12/20–12/21，延伸七天；原頁不可讀，功能依官方文件核對。\n完整步驟與GitHub資源：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-25.md\n原始線索：\nhttps://x.com/stencil_labs/status/2134555148286632428\nhttps://x.com/Gorden_Sun/status/2134679482577621047\nhttps://x.com/antigravity/status/2134741051776565532\n#AI工具 #美業AI #內容驗收\nAurevia 奧瑞維亞AI價值商學院",
+  "duplicate_check": "GitHub當日三檔初始NOT_FOUND；Metricool當次讀取未完整返回，未確認今日待發／已發布貼文，不可提交新貼文。",
+  "note": "先保留GitHub成品。未取得當次品牌與去重讀取結果前不發布；昨天483328675的最終結果亦待查，不能沿用PUBLISHING宣稱成功。"
+}
