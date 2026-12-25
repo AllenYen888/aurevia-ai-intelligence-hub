@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-25",
+  "timezone": "Asia/Taipei",
+  "search_cutoff": "2026-12-25T09:06:38.000+08:00",
+  "history": {
+    "available": true,
+    "articles_read": 29,
+    "scope": "索引可取得2026-11-26至2026-12-24文章；未列索引檔案未保證涵蓋",
+    "dedup_keys": [
+      "X URL",
+      "GitHub owner/repo",
+      "工具名稱"
+    ],
+    "result": "三個X URL及兩個新專案未見重複，Antigravity作新應用更新"
+  },
+  "counts": {
+    "new": 2,
+    "updated": 1
+  },
+  "items": [
+    {
+      "id": "tern-agent-workspace-review",
+      "change": "新增",
+      "title": "把Agent輸出、Markdown與修改差異放在同一工作區",
+      "tool": "Tern",
+      "category": "Agent／工作區／教學交付",
+      "tags": [
+        "工作區",
+        "Markdown",
+        "開源"
+      ],
+      "problem": "教學操作時反覆切換終端、檔案與差異畫面，難以核對Agent實際改了什麼。",
+      "summary": "Stencil作者README確認Tern把終端、Markdown編輯、檔案預覽與差異放在同一工作區，並可承載多種Agent。它是工作環境，不是新的AI模型，也不將作者效能數字當成本次測試。",
+      "steps": [
+        "從作者README連到官方下載頁，確認作業系統版本；先在測試資料夾安裝與開啟，不連正式客戶工作目錄。",
+        "用既有Agent整理一份虛構課程Markdown，將文稿與修改差異放在相鄰面板；保留原稿。",
+        "請Agent只改一個段落，逐項核對日期、費用與來源；先練本機流程，確有需求再設定手機或遠端連線。"
+      ],
+      "audience": "常用終端Agent的AI講師、內容顧問及有技術支援的中小企業。",
+      "example": "同畫面展示課程文稿、Agent操作與改稿差異，讓學員看到哪些內容真的被修改。",
+      "cost": "程式碼MIT可免費取得；所用Agent、模型API與遠端主機成本另計，服務免費額度未確認。",
+      "limits_privacy": "終端與Agent可操作其獲准的檔案；共享或遠端畫面可能包含命令、路徑與文稿。先移除學員名單及金鑰，未實測MacBook Air M4相容性。",
+      "x": {
+        "author": "Stencil（產品開發團隊）",
+        "handle": "@stencil_labs",
+        "url": "https://x.com/stencil_labs/status/2134555148286632428",
+        "posted_at": "2026-12-20T15:43:00.125+08:00"
+      },
+      "official": [
+        "https://github.com/stencil-hq/tern",
+        "https://stencil.so/tern",
+        "https://github.com/stencil-hq/tern/blob/main/LICENSE"
+      ],
+      "github": "https://github.com/stencil-hq/tern",
+      "license": "MIT（已讀作者LICENSE）；第三方元件與外部AI服務各依其條款。",
+      "date": "2026-12-25",
+      "collected_at": "2026-12-25T09:06:38.000+08:00",
+      "window": "最近48小時可驗證新候選不足，延伸7天",
+      "verification": "X原始網址已實際嘗試開啟但不可讀；未將索引或鏡像摘要當成已讀原文。官方／作者正文已查核；日期依X貼文ID換算，非原頁顯示日期核實。未安裝、未操作實測、未觀看示範影片；步驟與案例為本次編輯建議。"
+    },
+    {
+      "id": "nvidia-noca-observe-before-act",
+      "change": "新增",
+      "title": "電腦操作Agent先做觀察任務，再談自動辦公",
+      "tool": "NVIDIA Open Computer Agent（NOCA）",
+      "category": "Agent／電腦操作／研究驗收",
+      "tags": [
+        "電腦操作",
+        "驗收",
+        "開源",
+        "研究"
+      ],
+      "problem": "Agent回報成功時，缺少可回查的操作、結果與檔案證據。",
+      "summary": "NVIDIA官方將NOCA定位為實驗性研究工具，分開Agent沙箱與目標桌面，保存任務狀態及操作事件供檢查。不是裝好就能放心處理真實帳號的商業辦公助理，也不是同名的Noca商業平台。",
+      "steps": [
+        "由工程協作者依官方quickstart準備OpenShell、相容主機、隔離目標桌面及可用模型端點；先核對版本與必要條件。",
+        "先執行官方入門的桌面觀察任務，限制為描述畫面；檢查回答及事件紀錄，不先接正式信箱或FB帳號。",
+        "再用虛構檔案做一項可回復操作，對照結果檔與紀錄驗收；若中斷先查狀態，不把請求被接受當成完成。"
+      ],
+      "audience": "研究電腦操作Agent的技術講師、企業AI整合協作者。",
+      "example": "在隔離桌面讀取一份虛構課程表，回報欄位與待確認事項，作為課堂驗收練習。",
+      "cost": "NVIDIA程式公開；模型API、VM／主機與儲存另計，免費模型額度未確認。",
+      "limits_privacy": "目標桌面的控制器會以目標使用者權限操作；沙箱不等於目標桌面可任意開放。螢幕、事件與提示可能包含資料並送至模型端點，僅用測試帳號及假資料。",
+      "x": {
+        "author": "顯示名稱未確認（AI工具分享者，非已確認NVIDIA作者）",
+        "handle": "@Gorden_Sun",
+        "url": "https://x.com/Gorden_Sun/status/2134679482577621047",
+        "posted_at": "2026-12-20T23:57:03.730+08:00"
+      },
+      "official": [
+        "https://github.com/NVIDIA/NOCA",
+        "https://github.com/NVIDIA/NOCA/blob/main/hosted_docs/docs/quickstart/index.mdx",
+        "https://github.com/NVIDIA/NOCA/blob/main/LICENSE"
+      ],
+      "github": "https://github.com/NVIDIA/NOCA",
+      "license": "NVIDIA-authored程式Apache-2.0（官方LICENSE與README已核對）；第三方元件保留各自條款，未捆綁模型權重。",
+      "date": "2026-12-25",
+      "collected_at": "2026-12-25T09:06:38.000+08:00",
+      "window": "最近48小時可驗證新候選不足，延伸7天",
+      "verification": "X原始網址已實際嘗試開啟但不可讀；未將索引或鏡像摘要當成已讀原文。官方／作者正文已查核；日期依X貼文ID換算，非原頁顯示日期核實。未安裝、未操作實測、未觀看示範影片；步驟與案例為本次編輯建議。"
+    },
+    {
+      "id": "antigravity-browser-context-targeted-edit",
+      "change": "更新：Antigravity家族新應用，異於既有/btw、清單及WebMCP表單",
+      "title": "指定網頁元素與引用段落，讓Agent只改目標區塊",
+      "tool": "Google Antigravity App／Browser Add to Chat",
+      "category": "網站／內容改稿／Agent",
+      "tags": [
+        "Antigravity",
+        "網站改稿",
+        "更新"
+      ],
+      "problem": "只說「修改右邊那個按鈕」容易讓Agent找錯元素或改到其他內容。",
+      "summary": "官方changelog確認v2.42.0於12/17加入內建瀏覽器picker的Add to Chat；12/21的X是近期功能回顧，不是當日首次發布。官方瀏覽器文件另說明可對選取文字Comment或Quote，將網址與選段帶入訊息。",
+      "steps": [
+        "確認App已取得含該功能的版本；在測試工作區打開自有招生頁預覽，先排除正式學員資料。",
+        "在內建瀏覽器選取要修改的元素並用Add to Chat；文字段落可用Comment或Quote，補上「只改此處，其餘保留」與具體驗收要求。",
+        "檢查修改差異，再用桌面與手機寬度驗收；確認課程日期、價格、連結及其他段落未被誤改，保存改前／改後版本。"
+      ],
+      "audience": "已使用Antigravity的美業企劃、招生頁維護者與AI講師。",
+      "example": "只把報名按鈕文字改成「查看課程內容」，保留網址與價格，再核對是否只有目標處改動。",
+      "cost": "依帳號方案及模型用量；當期價格、免費額度未確認，不保證所有帳號已有相同介面。",
+      "limits_privacy": "瀏覽器可讀取頁面與選取內容；不要引用客人私訊、健康資料或未授權文件。功能逐步推送，Workspace與企業帳號另受管理員限制。選取不代表模型只看得到該區域。",
+      "x": {
+        "author": "Google Antigravity（產品開發團隊）",
+        "handle": "@antigravity",
+        "url": "https://x.com/antigravity/status/2134741051776565532",
+        "posted_at": "2026-12-21T04:01:42.971+08:00"
+      },
+      "official": [
+        "https://antigravity.google/docs/changelog/",
+        "https://antigravity.google/docs/browser/",
+        "https://antigravity.google/docs/at-mentions/"
+      ],
+      "github": "無（未確認App此功能專屬官方儲存庫）",
+      "license": null,
+      "date": "2026-12-25",
+      "collected_at": "2026-12-25T09:06:38.000+08:00",
+      "window": "最近48小時可驗證新候選不足，延伸7天",
+      "verification": "X原始網址已實際嘗試開啟但不可讀；未將索引或鏡像摘要當成已讀原文。官方／作者正文已查核；日期依X貼文ID換算，非原頁顯示日期核實。未安裝、未操作實測、未觀看示範影片；步驟與案例為本次編輯建議。"
+    }
+  ],
+  "best": {
+    "id": "antigravity-browser-context-targeted-edit",
+    "reason": "已有環境者可先指定單一元素改稿，對照差異與頁面即可驗收；範圍小且貼近招生頁維護，未實測。"
+  },
+  "facebook_text": "【AI工具情報｜改哪裡、改了什麼，都要看得見】\n2026-12-25｜搜尋截止09:06（台灣）\n\n① Antigravity：在內建瀏覽器指定元素，用Add to Chat交代修改；文字可用Comment或Quote。先只改一個報名按鈕，再核對網址、日期、價格與其他段落。功能12/17已推出。\n\n② Tern：把Agent操作、Markdown文稿與修改差異放在同一工作區。用虛構課程稿只改一段，核對實際差異；AI費用另計。\n\n③ NVIDIA NOCA：研究工具，可在隔離桌面執行任務並留紀錄。先做「描述畫面」的觀察練習，再看回答與紀錄；不要一開始就接正式信箱或粉專。\n\n已有Antigravity的團隊可先試第一項：明確指定元素、要求與驗收。三項均未實測，勿輸入客戶個資。\n\n本次X分享為12/20–12/21，延伸七天；原頁不可讀，功能依官方文件核對。\n完整步驟與GitHub資源：\nhttps://github.com/AllenYen888/aurevia-ai-intelligence-hub/blob/main/daily/2026/12/2026-12-25.md\n原始線索：\nhttps://x.com/stencil_labs/status/2134555148286632428\nhttps://x.com/Gorden_Sun/status/2134679482577621047\nhttps://x.com/antigravity/status/2134741051776565532\n#AI工具 #美業AI #內容驗收\nAurevia 奧瑞維亞AI價值商學院"
+}
